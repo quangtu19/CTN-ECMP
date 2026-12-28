@@ -1,0 +1,13 @@
+# T04 — Thời gian và chi phí
+
+T04 kế thừa T01–T03, dùng output mới. timing.json lưu mốc nanosecond từ perf_counter_ns theo cây khoảng đo. Khoảng cha đã gồm con; chỉ cộng các khoảng không chồng lấn. Đồng hồ là monotonic wall time, gồm thời gian chờ và lịch CPU, không phải CPU time, độ trễ một chiều hoặc RTT mạng.
+
+baseline_s chỉ đo 3 baseline; sanity_s riêng 6 sanity. configure_s, initialization_s riêng. training_elapsed_s tại B gồm chọn probe, I/O adapter, cập nhật Bayes, kiểm tra, ghi START/END có fsync và checkpoint của chính bước B. Không gồm holdout. algorithm_total_s là selection_total_s + update_total_s; recording_total_s là ghi journal/checkpoint; capture_total_s là thời gian adapter gọi gửi/thu, gồm cả chi phí tạo tiến trình, không phải thời gian truyền thuần mạng. Phần còn lại training_other_s được báo riêng. holdout_s, method_total_s, adapter_init_shared_s, capture_start_shared_s, cleanup_s và measured_run_s được lưu rõ phạm vi.
+
+measured_run_s đo từ đầu hàm run qua cleanup; không gồm ghi timing.json/metadata cuối, audit offline hoặc analyze. Cleanup gồm đóng capture, phục hồi và lưu báo cáo. Thời gian dựng lab setup_lab.sh không nằm trong run. Không gọi measured_run_s là toàn bộ thời gian dự án hoặc cộng nó với timer con. File runtime_breakdown.csv báo các timer mới. Chi phí shared chỉ tính một lần mỗi paired unit, không nhân theo ba phương pháp hay năm budget.
+
+Audit đối soát timer với span, không chấp nhận khoảng âm, ngoài cha, chồng lấn anh em, sai thứ tự phase/step, prefix lấy tương lai hoặc thiếu checkpoint. Tổng thành phần <= training elapsed với sai số tuyệt đối 1e-9 giây; không dùng sai số tương đối. 1e-9 là dung sai kiểm tra phép tính từ timestamp, không phải độ chính xác vật lý của thiết bị. Như mọi log cục bộ, dữ liệu bị sửa đồng bộ không được bảo đảm phát hiện.
+
+Mỗi phương pháp thực sự đo 3 baseline + 6 sanity + 32 training + 24 holdout = 65 probe; mỗi đơn vị 195. Pilot 3120, full 46800 probe theo kế hoạch, chưa tính kiểm tra ping/setup hoặc run lỗi/chạy lại. Prefix B là phân tích hồi cứu, không phải campaign thực sự dừng ở B: chi phí prefix giả định 9+B trước holdout, 33+B nếu cộng 24 holdout để đánh giá. Cả run thực tế vẫn phát đủ 195. Simulator được gắn SYNTHETIC_SOFTWARE_ONLY, real_packets_represented=0.
+
+Test T04 dùng đồng hồ kiểm soát độc lập: thao tác giả mất 2s configure, 3s/probe, 1s/selection; kiểm tra baseline=9s, sanity=18s, training=4B. Có kiểm tra corrupt timer/chronology, đếm probe và không cộng trùng. Timer mô phỏng không làm bằng chứng tốc độ Linux. Pilot thật ở T10 còn cần kiểm tra tính hoạt động và đánh giá nhiễu, tải máy, clock resolution, chi phí instrumentation. Legacy T03 và trước đó giữ timer cũ; không so end-to-end như cùng định nghĩa.

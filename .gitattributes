@@ -1,0 +1,4 @@
+# Preserve the original bytes of files covered by experiment manifests.
+* -text
+*.sh text eol=lf
+*.png binary

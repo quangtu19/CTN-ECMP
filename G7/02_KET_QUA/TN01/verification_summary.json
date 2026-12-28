@@ -1,0 +1,66 @@
+{
+  "real": true,
+  "planned": 240,
+  "valid": 240,
+  "issues": [],
+  "physical_probes": 46800,
+  "score_rows": 3600,
+  "saved_scores_all_fields_match": true,
+  "hash_seeds": [
+    12345,
+    23456,
+    34567
+  ],
+  "flow_seeds": [
+    13001,
+    13002,
+    13003,
+    13004,
+    13005,
+    13006,
+    13007,
+    13008,
+    13009,
+    13010
+  ],
+  "restored_runs": 240,
+  "failed_acquisition_runs": 0,
+  "phases": {
+    "baseline": 2160,
+    "sanity": 4320,
+    "training": 23040,
+    "holdout": 17280
+  },
+  "method_order_counts": {
+    "eig,random,sequential": 48,
+    "sequential,random,eig": 48,
+    "sequential,eig,random": 48,
+    "random,sequential,eig": 48,
+    "random,eig,sequential": 24,
+    "eig,sequential,random": 24
+  },
+  "effective_keys_cross_flowsets": 12211,
+  "contradictory_effective_keys": 0,
+  "input_unchanged": true,
+  "intentional_signal_tests": [
+    {
+      "signal": "SIGINT",
+      "physical_probes": 9,
+      "restored": true,
+      "not_scored": true
+    },
+    {
+      "signal": "SIGTERM",
+      "physical_probes": 9,
+      "restored": true,
+      "not_scored": true
+    }
+  ],
+  "intentional_test_probes": 18,
+  "pilot_probes": 3120,
+  "total_G7_known_probes_excluding_setup_ping": 49938,
+  "wrong_prefix_rows": 460,
+  "confident_wrong_prefix_rows": 2,
+  "measured_run_seconds_sum": 5500.189105632,
+  "comparison_limit": "Three selected hash seeds on one kernel/host; crossed shared flow seeds; descriptive bootstrap only, no multiplicity correction or universal superiority claim"
+}

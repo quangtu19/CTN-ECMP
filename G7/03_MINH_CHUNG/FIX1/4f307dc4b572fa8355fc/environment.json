@@ -1,0 +1,1824 @@
+{
+  "kernel": "7.0.0-43-generic",
+  "python": "3.14.4",
+  "source_route": "10.0.99.2 via 10.0.1.1 dev eth1 src 10.0.1.2 uid 0 \n    cache \n",
+  "route": [
+    {
+      "dst": "10.0.99.2",
+      "flags": [],
+      "nexthops": [
+        {
+          "gateway": "10.0.12.2",
+          "dev": "eth2",
+          "weight": 1,
+          "flags": []
+        },
+        {
+          "gateway": "10.0.13.2",
+          "dev": "eth3",
+          "weight": 1,
+          "flags": []
+        },
+        {
+          "gateway": "10.0.14.2",
+          "dev": "eth4",
+          "weight": 1,
+          "flags": []
+        },
+        {
+          "gateway": "10.0.15.2",
+          "dev": "eth5",
+          "weight": 1,
+          "flags": []
+        }
+      ]
+    }
+  ],
+  "sysctls": {
+    "fib_multipath_hash_policy": "0",
+    "fib_multipath_hash_fields": "7",
+    "fib_multipath_hash_seed": "0"
+  },
+  "docker": "{\"Client\":{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.9.3\",\"ApiVersion\":\"1.56\",\"DefaultAPIVersion\":\"1.56\",\"GitCommit\":\"5457199\",\"GoVersion\":\"go1.26.10\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"BuildTime\":\"Tue Nov  3 21:42:07 2026\",\"Context\":\"default\"},\"Server\":{\"Platform\":{\"Name\":\"Docker Engine - Community\"},\"Version\":\"29.9.3\",\"ApiVersion\":\"1.56\",\"MinAPIVersion\":\"1.40\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"Components\":[{\"Name\":\"Engine\",\"Version\":\"29.9.3\",\"Details\":{\"ApiVersion\":\"1.56\",\"Arch\":\"amd64\",\"BuildTime\":\"Tue Nov  3 21:42:07 2026\",\"Experimental\":\"false\",\"GitCommit\":\"70efc0e\",\"GoVersion\":\"go1.26.10\",\"KernelVersion\":\"7.0.0-43-generic\",\"MinAPIVersion\":\"1.40\",\"Module\":\"github.com/moby/moby/v2\",\"ModuleVersion\":\"v2.0.0+unknown\",\"Os\":\"linux\"}},{\"Name\":\"containerd\",\"Version\":\"v2.4.2\",\"Details\":{\"GitCommit\":\"b7a25261e029d68978bbf290df0a62fc819b3c51\"}},{\"Name\":\"runc\",\"Version\":\"1.5.2\",\"Details\":{\"GitCommit\":\"v1.5.2-0-g29dd3dc2\"}},{\"Name\":\"docker-init\",\"Version\":\"0.19.0\",\"Details\":{\"GitCommit\":\"de40ad0\"}}],\"GitCommit\":\"70efc0e\",\"GoVersion\":\"go1.26.10\",\"KernelVersion\":\"7.0.0-43-generic\",\"BuildTime\":\"2026-11-03T21:42:07.000000000+00:00\"}}\n",
+  "containerlab": "\n ⣴⡾⠛⠛⠖ ⢠⣶⠟⠛⢷⣦ ⢸⣿⣧  ⣿ ⠘⠛⢻⡟⠛⠛  ⣾⣿⡀  ⣿⡇ ⣿⣿⡄ ⢸⡇ ⣿⡟⠛⠛⠃⢸⣿⠛⠛⣷⡄ \u001b[38;2;0;201;255m⣿⡇\u001b[0m      \u001b[38;2;0;201;255m⣿⡇\u001b[0m    \n⢸⣿     ⣿⡇   ⣿⡇⢸⣿⠹⣧⡀⣿   ⢸⡇   ⣸⡏⢹⣧  ⣿⡇ ⣿⡏⢿⣄⢸⡇ ⣿⣧⣤⣤ ⢸⣿⣀⣀⣾⠇ \u001b[38;2;0;201;255m⣿⡇⠐⠟⠛⢿⡆\u001b[0m \u001b[38;2;0;201;255m⣿⡷⠛⢿⣆\u001b[0m \n⠘⣿⣄  ⡀ ⢻⣧⡀ ⣠⣿⠃⢸⣿ ⠘⣷⣿   ⢸⡇  ⢠⣿⠷⠶⢿⡆ ⣿⡇ ⣿⡇ ⢻⣾⡇ ⣿⡇   ⢸⣿⠉⢻⣧⡀ \u001b[38;2;0;201;255m⣿⡇⢰⡟⠛⣻⡇\u001b[0m \u001b[38;2;0;201;255m⣿⡇\u001b[0m \u001b[38;2;0;201;255m⣸⡿\u001b[0m \n ⠈⠙⠛⠛⠉  ⠉⠛⠛⠋⠁ ⠘⠛  ⠈⠛   ⠘⠃  ⠚⠃  ⠘⠛ ⠛⠃ ⠛⠃  ⠙⠃ ⠛⠛⠛⠛⠃⠘⠛  ⠙⠓ \u001b[38;2;0;201;255m⠛⠃⠈⠛⠛⠙⠃\u001b[0m \u001b[38;2;0;201;255m⠛⠛⠛⠛⠁\u001b[0m \n\n    version: 0.81.1\n     commit: 1e15948d5\n       date: 2026-10-15T08:17:35Z\n     source: https://github.com/srl-labs/containerlab\n rel. notes: https://containerlab.dev/rn/0.81/#0811\n",
+  "nodes": {
+    "s": [
+      {
+        "Id": "ff7f76699b8b71dfbabb720420a5087f9e10a27d8bb04616eb1032f914ed4d36",
+        "Created": "2026-11-24T16:39:01.259087896Z",
+        "Path": "/bin/sh",
+        "Args": [
+          "/docker/entrypoint.sh",
+          "/usr/sbin/nginx",
+          "-g",
+          "daemon off;"
+        ],
+        "State": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 3207501,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-11-24T16:39:01.355033017Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+        "ResolvConfPath": "/var/lib/docker/containers/ff7f76699b8b71dfbabb720420a5087f9e10a27d8bb04616eb1032f914ed4d36/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/ff7f76699b8b71dfbabb720420a5087f9e10a27d8bb04616eb1032f914ed4d36/hostname",
+        "HostsPath": "/var/lib/docker/containers/ff7f76699b8b71dfbabb720420a5087f9e10a27d8bb04616eb1032f914ed4d36/hosts",
+        "LogPath": "/var/lib/docker/containers/ff7f76699b8b71dfbabb720420a5087f9e10a27d8bb04616eb1032f914ed4d36/ff7f76699b8b71dfbabb720420a5087f9e10a27d8bb04616eb1032f914ed4d36-json.log",
+        "Name": "/clab-ctn-g7-v3-s",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "unconfined",
+        "ExecIDs": null,
+        "HostConfig": {
+          "Binds": null,
+          "ContainerIDFile": "",
+          "LogConfig": {
+            "Type": "json-file",
+            "Config": {}
+          },
+          "NetworkMode": "clab",
+          "PortBindings": {},
+          "RestartPolicy": {
+            "Name": "always",
+            "MaximumRetryCount": 0
+          },
+          "AutoRemove": false,
+          "VolumeDriver": "",
+          "VolumesFrom": null,
+          "ConsoleSize": [
+            0,
+            0
+          ],
+          "CapAdd": null,
+          "CapDrop": null,
+          "CgroupnsMode": "private",
+          "Dns": [
+            "192.168.0.1"
+          ],
+          "DnsOptions": null,
+          "DnsSearch": null,
+          "ExtraHosts": [
+            "d:172.20.20.40",
+            "d:3fff:172:20:20::28",
+            "r1:172.20.20.41",
+            "r1:3fff:172:20:20::29",
+            "r2:172.20.20.42",
+            "r2:3fff:172:20:20::2a",
+            "r3:172.20.20.43",
+            "r3:3fff:172:20:20::2b",
+            "r4:172.20.20.44",
+            "r4:3fff:172:20:20::2c",
+            "r5:172.20.20.45",
+            "r5:3fff:172:20:20::2d",
+            "s:172.20.20.46",
+            "s:3fff:172:20:20::2e"
+          ],
+          "GroupAdd": null,
+          "IpcMode": "private",
+          "Cgroup": "",
+          "Links": null,
+          "OomScoreAdj": 0,
+          "PidMode": "",
+          "Privileged": true,
+          "PublishAllPorts": false,
+          "ReadonlyRootfs": false,
+          "SecurityOpt": [
+            "label=disable"
+          ],
+          "UTSMode": "",
+          "UsernsMode": "",
+          "ShmSize": 67108864,
+          "Sysctls": {
+            "net.ipv6.conf.all.disable_ipv6": "0"
+          },
+          "Runtime": "runc",
+          "Isolation": "",
+          "CpuShares": 0,
+          "Memory": 0,
+          "NanoCpus": 0,
+          "CgroupParent": "",
+          "BlkioWeight": 0,
+          "BlkioWeightDevice": null,
+          "BlkioDeviceReadBps": null,
+          "BlkioDeviceWriteBps": null,
+          "BlkioDeviceReadIOps": null,
+          "BlkioDeviceWriteIOps": null,
+          "CpuPeriod": 0,
+          "CpuQuota": 0,
+          "CpuRealtimePeriod": 0,
+          "CpuRealtimeRuntime": 0,
+          "CpusetCpus": "",
+          "CpusetMems": "",
+          "Devices": null,
+          "DeviceCgroupRules": null,
+          "DeviceRequests": null,
+          "MemoryReservation": 0,
+          "MemorySwap": 0,
+          "MemorySwappiness": null,
+          "OomKillDisable": null,
+          "PidsLimit": null,
+          "Ulimits": [
+            {
+              "Name": "nofile",
+              "Hard": 524288,
+              "Soft": 524288
+            }
+          ],
+          "CpuCount": 0,
+          "CpuPercent": 0,
+          "IOMaximumIOps": 0,
+          "IOMaximumBandwidth": 0,
+          "MaskedPaths": null,
+          "ReadonlyPaths": null
+        },
+        "Storage": {
+          "RootFS": {
+            "Snapshot": {
+              "Name": "overlayfs"
+            }
+          }
+        },
+        "Mounts": [],
+        "Config": {
+          "Hostname": "s",
+          "Domainname": "",
+          "User": "",
+          "AttachStdin": false,
+          "AttachStdout": true,
+          "AttachStderr": true,
+          "ExposedPorts": {
+            "11443/tcp": {},
+            "1180/tcp": {},
+            "22/tcp": {},
+            "443/tcp": {},
+            "80/tcp": {},
+            "8080/tcp": {}
+          },
+          "Tty": true,
+          "OpenStdin": true,
+          "StdinOnce": false,
+          "Env": [
+            "no_proxy=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CLAB_NODE_LAB_DIR=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/s",
+            "CLAB_LABEL_CLAB_OWNER=cuong-kai",
+            "CLAB_LABEL_CLAB_NODE_LONGNAME=clab-ctn-g7-v3-s",
+            "CLAB_LABEL_CLAB_NODE_KIND=linux",
+            "CLAB_INTFS=1",
+            "NO_PROXY=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CLAB_NODE_GROUP=",
+            "CLAB_LABEL_CLAB_NODE_NAME=s",
+            "CLAB_LABEL_CLAB_TOPO_FILE=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "CLAB_LABEL_CONTAINERLAB=ctn-g7-v3",
+            "CLAB_LABEL_CLAB_NODE_TYPE=",
+            "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+          ],
+          "Cmd": [
+            "/usr/sbin/nginx",
+            "-g",
+            "daemon off;"
+          ],
+          "Image": "ghcr.io/srl-labs/network-multitool:latest",
+          "Volumes": null,
+          "WorkingDir": "/",
+          "Entrypoint": [
+            "/bin/sh",
+            "/docker/entrypoint.sh"
+          ],
+          "Labels": {
+            "clab-mgmt-net-bridge": "br-a060cdb3cfef",
+            "clab-node-group": "",
+            "clab-node-kind": "linux",
+            "clab-node-lab-dir": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/s",
+            "clab-node-longname": "clab-ctn-g7-v3-s",
+            "clab-node-name": "s",
+            "clab-node-type": "",
+            "clab-owner": "cuong-kai",
+            "clab-topo-file": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "containerlab": "ctn-g7-v3"
+          }
+        },
+        "NetworkSettings": {
+          "SandboxID": "642fde158a99a4629248f63a39102600d10c69d474dfe5a2d9b391dec57a9b39",
+          "SandboxKey": "/var/run/docker/netns/642fde158a99",
+          "Ports": {
+            "11443/tcp": null,
+            "1180/tcp": null,
+            "22/tcp": null,
+            "443/tcp": null,
+            "80/tcp": null,
+            "8080/tcp": null
+          },
+          "Networks": {
+            "clab": {
+              "IPAMConfig": {
+                "IPv4Address": "172.20.20.46",
+                "IPv6Address": "3fff:172:20:20::2e"
+              },
+              "Links": null,
+              "Aliases": null,
+              "DriverOpts": null,
+              "GwPriority": 0,
+              "NetworkID": "a060cdb3cfefabbb3ddea09cb4eb563f017314dd387d772f646b0ea682b205a2",
+              "EndpointID": "6f3db018f9a78db3f71d5888e4cfebba93747531e959edb63005f52ea963ca52",
+              "Gateway": "172.20.20.1",
+              "IPAddress": "172.20.20.46",
+              "MacAddress": "22:60:2c:e7:3d:6e",
+              "IPPrefixLen": 24,
+              "IPv6Gateway": "3fff:172:20:20::1",
+              "GlobalIPv6Address": "3fff:172:20:20::2e",
+              "GlobalIPv6PrefixLen": 64,
+              "DNSNames": [
+                "clab-ctn-g7-v3-s",
+                "ff7f76699b8b",
+                "s"
+              ]
+            }
+          }
+        },
+        "ImageManifestDescriptor": {
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "digest": "sha256:230cd0aa541c145aea308c7238338398a84ae07a211657687b28a0a809ee743c",
+          "size": 6728,
+          "platform": {
+            "architecture": "amd64",
+            "os": "linux"
+          }
+        }
+      }
+    ],
+    "r1": [
+      {
+        "Id": "879bd6b331b6149ed7edaef3ee2248b64d538fbe2373cc5f8b4cb39cb1ecb61a",
+        "Created": "2026-11-24T16:39:01.258828226Z",
+        "Path": "/bin/sh",
+        "Args": [
+          "/docker/entrypoint.sh",
+          "/usr/sbin/nginx",
+          "-g",
+          "daemon off;"
+        ],
+        "State": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 3207478,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-11-24T16:39:01.355865313Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+        "ResolvConfPath": "/var/lib/docker/containers/879bd6b331b6149ed7edaef3ee2248b64d538fbe2373cc5f8b4cb39cb1ecb61a/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/879bd6b331b6149ed7edaef3ee2248b64d538fbe2373cc5f8b4cb39cb1ecb61a/hostname",
+        "HostsPath": "/var/lib/docker/containers/879bd6b331b6149ed7edaef3ee2248b64d538fbe2373cc5f8b4cb39cb1ecb61a/hosts",
+        "LogPath": "/var/lib/docker/containers/879bd6b331b6149ed7edaef3ee2248b64d538fbe2373cc5f8b4cb39cb1ecb61a/879bd6b331b6149ed7edaef3ee2248b64d538fbe2373cc5f8b4cb39cb1ecb61a-json.log",
+        "Name": "/clab-ctn-g7-v3-r1",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "unconfined",
+        "ExecIDs": null,
+        "HostConfig": {
+          "Binds": null,
+          "ContainerIDFile": "",
+          "LogConfig": {
+            "Type": "json-file",
+            "Config": {}
+          },
+          "NetworkMode": "clab",
+          "PortBindings": {},
+          "RestartPolicy": {
+            "Name": "always",
+            "MaximumRetryCount": 0
+          },
+          "AutoRemove": false,
+          "VolumeDriver": "",
+          "VolumesFrom": null,
+          "ConsoleSize": [
+            0,
+            0
+          ],
+          "CapAdd": null,
+          "CapDrop": null,
+          "CgroupnsMode": "private",
+          "Dns": [
+            "192.168.0.1"
+          ],
+          "DnsOptions": null,
+          "DnsSearch": null,
+          "ExtraHosts": [
+            "d:172.20.20.40",
+            "d:3fff:172:20:20::28",
+            "r1:172.20.20.41",
+            "r1:3fff:172:20:20::29",
+            "r2:172.20.20.42",
+            "r2:3fff:172:20:20::2a",
+            "r3:172.20.20.43",
+            "r3:3fff:172:20:20::2b",
+            "r4:172.20.20.44",
+            "r4:3fff:172:20:20::2c",
+            "r5:172.20.20.45",
+            "r5:3fff:172:20:20::2d",
+            "s:172.20.20.46",
+            "s:3fff:172:20:20::2e"
+          ],
+          "GroupAdd": null,
+          "IpcMode": "private",
+          "Cgroup": "",
+          "Links": null,
+          "OomScoreAdj": 0,
+          "PidMode": "",
+          "Privileged": true,
+          "PublishAllPorts": false,
+          "ReadonlyRootfs": false,
+          "SecurityOpt": [
+            "label=disable"
+          ],
+          "UTSMode": "",
+          "UsernsMode": "",
+          "ShmSize": 67108864,
+          "Sysctls": {
+            "net.ipv6.conf.all.disable_ipv6": "0"
+          },
+          "Runtime": "runc",
+          "Isolation": "",
+          "CpuShares": 0,
+          "Memory": 0,
+          "NanoCpus": 0,
+          "CgroupParent": "",
+          "BlkioWeight": 0,
+          "BlkioWeightDevice": null,
+          "BlkioDeviceReadBps": null,
+          "BlkioDeviceWriteBps": null,
+          "BlkioDeviceReadIOps": null,
+          "BlkioDeviceWriteIOps": null,
+          "CpuPeriod": 0,
+          "CpuQuota": 0,
+          "CpuRealtimePeriod": 0,
+          "CpuRealtimeRuntime": 0,
+          "CpusetCpus": "",
+          "CpusetMems": "",
+          "Devices": null,
+          "DeviceCgroupRules": null,
+          "DeviceRequests": null,
+          "MemoryReservation": 0,
+          "MemorySwap": 0,
+          "MemorySwappiness": null,
+          "OomKillDisable": null,
+          "PidsLimit": null,
+          "Ulimits": [
+            {
+              "Name": "nofile",
+              "Hard": 524288,
+              "Soft": 524288
+            }
+          ],
+          "CpuCount": 0,
+          "CpuPercent": 0,
+          "IOMaximumIOps": 0,
+          "IOMaximumBandwidth": 0,
+          "MaskedPaths": null,
+          "ReadonlyPaths": null
+        },
+        "Storage": {
+          "RootFS": {
+            "Snapshot": {
+              "Name": "overlayfs"
+            }
+          }
+        },
+        "Mounts": [],
+        "Config": {
+          "Hostname": "r1",
+          "Domainname": "",
+          "User": "",
+          "AttachStdin": false,
+          "AttachStdout": true,
+          "AttachStderr": true,
+          "ExposedPorts": {
+            "11443/tcp": {},
+            "1180/tcp": {},
+            "22/tcp": {},
+            "443/tcp": {},
+            "80/tcp": {},
+            "8080/tcp": {}
+          },
+          "Tty": true,
+          "OpenStdin": true,
+          "StdinOnce": false,
+          "Env": [
+            "no_proxy=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "NO_PROXY=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CLAB_NODE_GROUP=",
+            "CLAB_LABEL_CLAB_TOPO_FILE=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "CLAB_LABEL_CONTAINERLAB=ctn-g7-v3",
+            "CLAB_LABEL_CLAB_NODE_NAME=r1",
+            "CLAB_LABEL_CLAB_NODE_KIND=linux",
+            "CLAB_LABEL_CLAB_NODE_TYPE=",
+            "CLAB_LABEL_CLAB_OWNER=cuong-kai",
+            "CLAB_LABEL_CLAB_NODE_LONGNAME=clab-ctn-g7-v3-r1",
+            "CLAB_LABEL_CLAB_NODE_LAB_DIR=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r1",
+            "CLAB_INTFS=5",
+            "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+          ],
+          "Cmd": [
+            "/usr/sbin/nginx",
+            "-g",
+            "daemon off;"
+          ],
+          "Image": "ghcr.io/srl-labs/network-multitool:latest",
+          "Volumes": null,
+          "WorkingDir": "/",
+          "Entrypoint": [
+            "/bin/sh",
+            "/docker/entrypoint.sh"
+          ],
+          "Labels": {
+            "clab-mgmt-net-bridge": "br-a060cdb3cfef",
+            "clab-node-group": "",
+            "clab-node-kind": "linux",
+            "clab-node-lab-dir": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r1",
+            "clab-node-longname": "clab-ctn-g7-v3-r1",
+            "clab-node-name": "r1",
+            "clab-node-type": "",
+            "clab-owner": "cuong-kai",
+            "clab-topo-file": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "containerlab": "ctn-g7-v3"
+          }
+        },
+        "NetworkSettings": {
+          "SandboxID": "a546a20f1f81a86db9a11299acb668a32f8458b7cbd3c6578a47eb9b54419b19",
+          "SandboxKey": "/var/run/docker/netns/a546a20f1f81",
+          "Ports": {
+            "11443/tcp": null,
+            "1180/tcp": null,
+            "22/tcp": null,
+            "443/tcp": null,
+            "80/tcp": null,
+            "8080/tcp": null
+          },
+          "Networks": {
+            "clab": {
+              "IPAMConfig": {
+                "IPv4Address": "172.20.20.41",
+                "IPv6Address": "3fff:172:20:20::29"
+              },
+              "Links": null,
+              "Aliases": null,
+              "DriverOpts": null,
+              "GwPriority": 0,
+              "NetworkID": "a060cdb3cfefabbb3ddea09cb4eb563f017314dd387d772f646b0ea682b205a2",
+              "EndpointID": "070e633382acb56c16e2101de326ad895921d575e51552bebe8d0d2876c95f69",
+              "Gateway": "172.20.20.1",
+              "IPAddress": "172.20.20.41",
+              "MacAddress": "aa:96:2a:90:c7:cd",
+              "IPPrefixLen": 24,
+              "IPv6Gateway": "3fff:172:20:20::1",
+              "GlobalIPv6Address": "3fff:172:20:20::29",
+              "GlobalIPv6PrefixLen": 64,
+              "DNSNames": [
+                "clab-ctn-g7-v3-r1",
+                "879bd6b331b6",
+                "r1"
+              ]
+            }
+          }
+        },
+        "ImageManifestDescriptor": {
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "digest": "sha256:230cd0aa541c145aea308c7238338398a84ae07a211657687b28a0a809ee743c",
+          "size": 6728,
+          "platform": {
+            "architecture": "amd64",
+            "os": "linux"
+          }
+        }
+      }
+    ],
+    "r2": [
+      {
+        "Id": "8d39944d2231d452031d058b5653bbf369ff84c8e32770ec45dd90239eb1fc12",
+        "Created": "2026-11-24T16:39:01.259167934Z",
+        "Path": "/bin/sh",
+        "Args": [
+          "/docker/entrypoint.sh",
+          "/usr/sbin/nginx",
+          "-g",
+          "daemon off;"
+        ],
+        "State": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 3207484,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-11-24T16:39:01.368329645Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+        "ResolvConfPath": "/var/lib/docker/containers/8d39944d2231d452031d058b5653bbf369ff84c8e32770ec45dd90239eb1fc12/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/8d39944d2231d452031d058b5653bbf369ff84c8e32770ec45dd90239eb1fc12/hostname",
+        "HostsPath": "/var/lib/docker/containers/8d39944d2231d452031d058b5653bbf369ff84c8e32770ec45dd90239eb1fc12/hosts",
+        "LogPath": "/var/lib/docker/containers/8d39944d2231d452031d058b5653bbf369ff84c8e32770ec45dd90239eb1fc12/8d39944d2231d452031d058b5653bbf369ff84c8e32770ec45dd90239eb1fc12-json.log",
+        "Name": "/clab-ctn-g7-v3-r2",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "unconfined",
+        "ExecIDs": null,
+        "HostConfig": {
+          "Binds": null,
+          "ContainerIDFile": "",
+          "LogConfig": {
+            "Type": "json-file",
+            "Config": {}
+          },
+          "NetworkMode": "clab",
+          "PortBindings": {},
+          "RestartPolicy": {
+            "Name": "always",
+            "MaximumRetryCount": 0
+          },
+          "AutoRemove": false,
+          "VolumeDriver": "",
+          "VolumesFrom": null,
+          "ConsoleSize": [
+            0,
+            0
+          ],
+          "CapAdd": null,
+          "CapDrop": null,
+          "CgroupnsMode": "private",
+          "Dns": [
+            "192.168.0.1"
+          ],
+          "DnsOptions": null,
+          "DnsSearch": null,
+          "ExtraHosts": [
+            "d:172.20.20.40",
+            "d:3fff:172:20:20::28",
+            "r1:172.20.20.41",
+            "r1:3fff:172:20:20::29",
+            "r2:172.20.20.42",
+            "r2:3fff:172:20:20::2a",
+            "r3:172.20.20.43",
+            "r3:3fff:172:20:20::2b",
+            "r4:172.20.20.44",
+            "r4:3fff:172:20:20::2c",
+            "r5:172.20.20.45",
+            "r5:3fff:172:20:20::2d",
+            "s:172.20.20.46",
+            "s:3fff:172:20:20::2e"
+          ],
+          "GroupAdd": null,
+          "IpcMode": "private",
+          "Cgroup": "",
+          "Links": null,
+          "OomScoreAdj": 0,
+          "PidMode": "",
+          "Privileged": true,
+          "PublishAllPorts": false,
+          "ReadonlyRootfs": false,
+          "SecurityOpt": [
+            "label=disable"
+          ],
+          "UTSMode": "",
+          "UsernsMode": "",
+          "ShmSize": 67108864,
+          "Sysctls": {
+            "net.ipv6.conf.all.disable_ipv6": "0"
+          },
+          "Runtime": "runc",
+          "Isolation": "",
+          "CpuShares": 0,
+          "Memory": 0,
+          "NanoCpus": 0,
+          "CgroupParent": "",
+          "BlkioWeight": 0,
+          "BlkioWeightDevice": null,
+          "BlkioDeviceReadBps": null,
+          "BlkioDeviceWriteBps": null,
+          "BlkioDeviceReadIOps": null,
+          "BlkioDeviceWriteIOps": null,
+          "CpuPeriod": 0,
+          "CpuQuota": 0,
+          "CpuRealtimePeriod": 0,
+          "CpuRealtimeRuntime": 0,
+          "CpusetCpus": "",
+          "CpusetMems": "",
+          "Devices": null,
+          "DeviceCgroupRules": null,
+          "DeviceRequests": null,
+          "MemoryReservation": 0,
+          "MemorySwap": 0,
+          "MemorySwappiness": null,
+          "OomKillDisable": null,
+          "PidsLimit": null,
+          "Ulimits": [
+            {
+              "Name": "nofile",
+              "Hard": 524288,
+              "Soft": 524288
+            }
+          ],
+          "CpuCount": 0,
+          "CpuPercent": 0,
+          "IOMaximumIOps": 0,
+          "IOMaximumBandwidth": 0,
+          "MaskedPaths": null,
+          "ReadonlyPaths": null
+        },
+        "Storage": {
+          "RootFS": {
+            "Snapshot": {
+              "Name": "overlayfs"
+            }
+          }
+        },
+        "Mounts": [],
+        "Config": {
+          "Hostname": "r2",
+          "Domainname": "",
+          "User": "",
+          "AttachStdin": false,
+          "AttachStdout": true,
+          "AttachStderr": true,
+          "ExposedPorts": {
+            "11443/tcp": {},
+            "1180/tcp": {},
+            "22/tcp": {},
+            "443/tcp": {},
+            "80/tcp": {},
+            "8080/tcp": {}
+          },
+          "Tty": true,
+          "OpenStdin": true,
+          "StdinOnce": false,
+          "Env": [
+            "CLAB_LABEL_CLAB_NODE_NAME=r2",
+            "CLAB_LABEL_CLAB_NODE_LONGNAME=clab-ctn-g7-v3-r2",
+            "CLAB_LABEL_CLAB_NODE_KIND=linux",
+            "CLAB_INTFS=2",
+            "NO_PROXY=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CLAB_NODE_LAB_DIR=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r2",
+            "CLAB_LABEL_CLAB_TOPO_FILE=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "CLAB_LABEL_CLAB_OWNER=cuong-kai",
+            "CLAB_LABEL_CONTAINERLAB=ctn-g7-v3",
+            "CLAB_LABEL_CLAB_NODE_GROUP=",
+            "no_proxy=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CLAB_NODE_TYPE=",
+            "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+          ],
+          "Cmd": [
+            "/usr/sbin/nginx",
+            "-g",
+            "daemon off;"
+          ],
+          "Image": "ghcr.io/srl-labs/network-multitool:latest",
+          "Volumes": null,
+          "WorkingDir": "/",
+          "Entrypoint": [
+            "/bin/sh",
+            "/docker/entrypoint.sh"
+          ],
+          "Labels": {
+            "clab-mgmt-net-bridge": "br-a060cdb3cfef",
+            "clab-node-group": "",
+            "clab-node-kind": "linux",
+            "clab-node-lab-dir": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r2",
+            "clab-node-longname": "clab-ctn-g7-v3-r2",
+            "clab-node-name": "r2",
+            "clab-node-type": "",
+            "clab-owner": "cuong-kai",
+            "clab-topo-file": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "containerlab": "ctn-g7-v3"
+          }
+        },
+        "NetworkSettings": {
+          "SandboxID": "fe04f4791bdd07d2aed2a5c242fa5441d2b5ad62fd6e966ea355efa3a607c927",
+          "SandboxKey": "/var/run/docker/netns/fe04f4791bdd",
+          "Ports": {
+            "11443/tcp": null,
+            "1180/tcp": null,
+            "22/tcp": null,
+            "443/tcp": null,
+            "80/tcp": null,
+            "8080/tcp": null
+          },
+          "Networks": {
+            "clab": {
+              "IPAMConfig": {
+                "IPv4Address": "172.20.20.42",
+                "IPv6Address": "3fff:172:20:20::2a"
+              },
+              "Links": null,
+              "Aliases": null,
+              "DriverOpts": null,
+              "GwPriority": 0,
+              "NetworkID": "a060cdb3cfefabbb3ddea09cb4eb563f017314dd387d772f646b0ea682b205a2",
+              "EndpointID": "aba7c949f6384441a51d481f24a1f0b3653166e3ed0cf487fd0685f768a06b42",
+              "Gateway": "172.20.20.1",
+              "IPAddress": "172.20.20.42",
+              "MacAddress": "be:02:ae:9a:51:e7",
+              "IPPrefixLen": 24,
+              "IPv6Gateway": "3fff:172:20:20::1",
+              "GlobalIPv6Address": "3fff:172:20:20::2a",
+              "GlobalIPv6PrefixLen": 64,
+              "DNSNames": [
+                "clab-ctn-g7-v3-r2",
+                "8d39944d2231",
+                "r2"
+              ]
+            }
+          }
+        },
+        "ImageManifestDescriptor": {
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "digest": "sha256:230cd0aa541c145aea308c7238338398a84ae07a211657687b28a0a809ee743c",
+          "size": 6728,
+          "platform": {
+            "architecture": "amd64",
+            "os": "linux"
+          }
+        }
+      }
+    ],
+    "r3": [
+      {
+        "Id": "5f5b96240735c726da3aafe1ed2f52c412118dbd207f3b8af4824b551eb5d2ab",
+        "Created": "2026-11-24T16:39:01.258332355Z",
+        "Path": "/bin/sh",
+        "Args": [
+          "/docker/entrypoint.sh",
+          "/usr/sbin/nginx",
+          "-g",
+          "daemon off;"
+        ],
+        "State": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 3207462,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-11-24T16:39:01.370295742Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+        "ResolvConfPath": "/var/lib/docker/containers/5f5b96240735c726da3aafe1ed2f52c412118dbd207f3b8af4824b551eb5d2ab/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/5f5b96240735c726da3aafe1ed2f52c412118dbd207f3b8af4824b551eb5d2ab/hostname",
+        "HostsPath": "/var/lib/docker/containers/5f5b96240735c726da3aafe1ed2f52c412118dbd207f3b8af4824b551eb5d2ab/hosts",
+        "LogPath": "/var/lib/docker/containers/5f5b96240735c726da3aafe1ed2f52c412118dbd207f3b8af4824b551eb5d2ab/5f5b96240735c726da3aafe1ed2f52c412118dbd207f3b8af4824b551eb5d2ab-json.log",
+        "Name": "/clab-ctn-g7-v3-r3",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "unconfined",
+        "ExecIDs": null,
+        "HostConfig": {
+          "Binds": null,
+          "ContainerIDFile": "",
+          "LogConfig": {
+            "Type": "json-file",
+            "Config": {}
+          },
+          "NetworkMode": "clab",
+          "PortBindings": {},
+          "RestartPolicy": {
+            "Name": "always",
+            "MaximumRetryCount": 0
+          },
+          "AutoRemove": false,
+          "VolumeDriver": "",
+          "VolumesFrom": null,
+          "ConsoleSize": [
+            0,
+            0
+          ],
+          "CapAdd": null,
+          "CapDrop": null,
+          "CgroupnsMode": "private",
+          "Dns": [
+            "192.168.0.1"
+          ],
+          "DnsOptions": null,
+          "DnsSearch": null,
+          "ExtraHosts": [
+            "d:172.20.20.40",
+            "d:3fff:172:20:20::28",
+            "r1:172.20.20.41",
+            "r1:3fff:172:20:20::29",
+            "r2:172.20.20.42",
+            "r2:3fff:172:20:20::2a",
+            "r3:172.20.20.43",
+            "r3:3fff:172:20:20::2b",
+            "r4:172.20.20.44",
+            "r4:3fff:172:20:20::2c",
+            "r5:172.20.20.45",
+            "r5:3fff:172:20:20::2d",
+            "s:172.20.20.46",
+            "s:3fff:172:20:20::2e"
+          ],
+          "GroupAdd": null,
+          "IpcMode": "private",
+          "Cgroup": "",
+          "Links": null,
+          "OomScoreAdj": 0,
+          "PidMode": "",
+          "Privileged": true,
+          "PublishAllPorts": false,
+          "ReadonlyRootfs": false,
+          "SecurityOpt": [
+            "label=disable"
+          ],
+          "UTSMode": "",
+          "UsernsMode": "",
+          "ShmSize": 67108864,
+          "Sysctls": {
+            "net.ipv6.conf.all.disable_ipv6": "0"
+          },
+          "Runtime": "runc",
+          "Isolation": "",
+          "CpuShares": 0,
+          "Memory": 0,
+          "NanoCpus": 0,
+          "CgroupParent": "",
+          "BlkioWeight": 0,
+          "BlkioWeightDevice": null,
+          "BlkioDeviceReadBps": null,
+          "BlkioDeviceWriteBps": null,
+          "BlkioDeviceReadIOps": null,
+          "BlkioDeviceWriteIOps": null,
+          "CpuPeriod": 0,
+          "CpuQuota": 0,
+          "CpuRealtimePeriod": 0,
+          "CpuRealtimeRuntime": 0,
+          "CpusetCpus": "",
+          "CpusetMems": "",
+          "Devices": null,
+          "DeviceCgroupRules": null,
+          "DeviceRequests": null,
+          "MemoryReservation": 0,
+          "MemorySwap": 0,
+          "MemorySwappiness": null,
+          "OomKillDisable": null,
+          "PidsLimit": null,
+          "Ulimits": [
+            {
+              "Name": "nofile",
+              "Hard": 524288,
+              "Soft": 524288
+            }
+          ],
+          "CpuCount": 0,
+          "CpuPercent": 0,
+          "IOMaximumIOps": 0,
+          "IOMaximumBandwidth": 0,
+          "MaskedPaths": null,
+          "ReadonlyPaths": null
+        },
+        "Storage": {
+          "RootFS": {
+            "Snapshot": {
+              "Name": "overlayfs"
+            }
+          }
+        },
+        "Mounts": [],
+        "Config": {
+          "Hostname": "r3",
+          "Domainname": "",
+          "User": "",
+          "AttachStdin": false,
+          "AttachStdout": true,
+          "AttachStderr": true,
+          "ExposedPorts": {
+            "11443/tcp": {},
+            "1180/tcp": {},
+            "22/tcp": {},
+            "443/tcp": {},
+            "80/tcp": {},
+            "8080/tcp": {}
+          },
+          "Tty": true,
+          "OpenStdin": true,
+          "StdinOnce": false,
+          "Env": [
+            "CLAB_LABEL_CLAB_OWNER=cuong-kai",
+            "CLAB_INTFS=2",
+            "no_proxy=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "NO_PROXY=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CLAB_NODE_NAME=r3",
+            "CLAB_LABEL_CLAB_NODE_KIND=linux",
+            "CLAB_LABEL_CLAB_NODE_GROUP=",
+            "CLAB_LABEL_CLAB_NODE_LAB_DIR=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r3",
+            "CLAB_LABEL_CLAB_TOPO_FILE=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "CLAB_LABEL_CONTAINERLAB=ctn-g7-v3",
+            "CLAB_LABEL_CLAB_NODE_LONGNAME=clab-ctn-g7-v3-r3",
+            "CLAB_LABEL_CLAB_NODE_TYPE=",
+            "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+          ],
+          "Cmd": [
+            "/usr/sbin/nginx",
+            "-g",
+            "daemon off;"
+          ],
+          "Image": "ghcr.io/srl-labs/network-multitool:latest",
+          "Volumes": null,
+          "WorkingDir": "/",
+          "Entrypoint": [
+            "/bin/sh",
+            "/docker/entrypoint.sh"
+          ],
+          "Labels": {
+            "clab-mgmt-net-bridge": "br-a060cdb3cfef",
+            "clab-node-group": "",
+            "clab-node-kind": "linux",
+            "clab-node-lab-dir": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r3",
+            "clab-node-longname": "clab-ctn-g7-v3-r3",
+            "clab-node-name": "r3",
+            "clab-node-type": "",
+            "clab-owner": "cuong-kai",
+            "clab-topo-file": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "containerlab": "ctn-g7-v3"
+          }
+        },
+        "NetworkSettings": {
+          "SandboxID": "604052e2950a21c7d5fb5971091ee6109274e3b1368cf8f944f1acb452607596",
+          "SandboxKey": "/var/run/docker/netns/604052e2950a",
+          "Ports": {
+            "11443/tcp": null,
+            "1180/tcp": null,
+            "22/tcp": null,
+            "443/tcp": null,
+            "80/tcp": null,
+            "8080/tcp": null
+          },
+          "Networks": {
+            "clab": {
+              "IPAMConfig": {
+                "IPv4Address": "172.20.20.43",
+                "IPv6Address": "3fff:172:20:20::2b"
+              },
+              "Links": null,
+              "Aliases": null,
+              "DriverOpts": null,
+              "GwPriority": 0,
+              "NetworkID": "a060cdb3cfefabbb3ddea09cb4eb563f017314dd387d772f646b0ea682b205a2",
+              "EndpointID": "27831d6de63f20779019a30e1d8488150e1bdf28ae2270b350ea6e0152e85197",
+              "Gateway": "172.20.20.1",
+              "IPAddress": "172.20.20.43",
+              "MacAddress": "26:d6:9f:83:b0:7c",
+              "IPPrefixLen": 24,
+              "IPv6Gateway": "3fff:172:20:20::1",
+              "GlobalIPv6Address": "3fff:172:20:20::2b",
+              "GlobalIPv6PrefixLen": 64,
+              "DNSNames": [
+                "clab-ctn-g7-v3-r3",
+                "5f5b96240735",
+                "r3"
+              ]
+            }
+          }
+        },
+        "ImageManifestDescriptor": {
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "digest": "sha256:230cd0aa541c145aea308c7238338398a84ae07a211657687b28a0a809ee743c",
+          "size": 6728,
+          "platform": {
+            "architecture": "amd64",
+            "os": "linux"
+          }
+        }
+      }
+    ],
+    "r4": [
+      {
+        "Id": "7fb92ae919d164ef6a3e36901e554d6d16224d1115addce7b663e98f379bc0a5",
+        "Created": "2026-11-24T16:39:01.258438653Z",
+        "Path": "/bin/sh",
+        "Args": [
+          "/docker/entrypoint.sh",
+          "/usr/sbin/nginx",
+          "-g",
+          "daemon off;"
+        ],
+        "State": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 3207470,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-11-24T16:39:01.361502538Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+        "ResolvConfPath": "/var/lib/docker/containers/7fb92ae919d164ef6a3e36901e554d6d16224d1115addce7b663e98f379bc0a5/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/7fb92ae919d164ef6a3e36901e554d6d16224d1115addce7b663e98f379bc0a5/hostname",
+        "HostsPath": "/var/lib/docker/containers/7fb92ae919d164ef6a3e36901e554d6d16224d1115addce7b663e98f379bc0a5/hosts",
+        "LogPath": "/var/lib/docker/containers/7fb92ae919d164ef6a3e36901e554d6d16224d1115addce7b663e98f379bc0a5/7fb92ae919d164ef6a3e36901e554d6d16224d1115addce7b663e98f379bc0a5-json.log",
+        "Name": "/clab-ctn-g7-v3-r4",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "unconfined",
+        "ExecIDs": null,
+        "HostConfig": {
+          "Binds": null,
+          "ContainerIDFile": "",
+          "LogConfig": {
+            "Type": "json-file",
+            "Config": {}
+          },
+          "NetworkMode": "clab",
+          "PortBindings": {},
+          "RestartPolicy": {
+            "Name": "always",
+            "MaximumRetryCount": 0
+          },
+          "AutoRemove": false,
+          "VolumeDriver": "",
+          "VolumesFrom": null,
+          "ConsoleSize": [
+            0,
+            0
+          ],
+          "CapAdd": null,
+          "CapDrop": null,
+          "CgroupnsMode": "private",
+          "Dns": [
+            "192.168.0.1"
+          ],
+          "DnsOptions": null,
+          "DnsSearch": null,
+          "ExtraHosts": [
+            "d:172.20.20.40",
+            "d:3fff:172:20:20::28",
+            "r1:172.20.20.41",
+            "r1:3fff:172:20:20::29",
+            "r2:172.20.20.42",
+            "r2:3fff:172:20:20::2a",
+            "r3:172.20.20.43",
+            "r3:3fff:172:20:20::2b",
+            "r4:172.20.20.44",
+            "r4:3fff:172:20:20::2c",
+            "r5:172.20.20.45",
+            "r5:3fff:172:20:20::2d",
+            "s:172.20.20.46",
+            "s:3fff:172:20:20::2e"
+          ],
+          "GroupAdd": null,
+          "IpcMode": "private",
+          "Cgroup": "",
+          "Links": null,
+          "OomScoreAdj": 0,
+          "PidMode": "",
+          "Privileged": true,
+          "PublishAllPorts": false,
+          "ReadonlyRootfs": false,
+          "SecurityOpt": [
+            "label=disable"
+          ],
+          "UTSMode": "",
+          "UsernsMode": "",
+          "ShmSize": 67108864,
+          "Sysctls": {
+            "net.ipv6.conf.all.disable_ipv6": "0"
+          },
+          "Runtime": "runc",
+          "Isolation": "",
+          "CpuShares": 0,
+          "Memory": 0,
+          "NanoCpus": 0,
+          "CgroupParent": "",
+          "BlkioWeight": 0,
+          "BlkioWeightDevice": null,
+          "BlkioDeviceReadBps": null,
+          "BlkioDeviceWriteBps": null,
+          "BlkioDeviceReadIOps": null,
+          "BlkioDeviceWriteIOps": null,
+          "CpuPeriod": 0,
+          "CpuQuota": 0,
+          "CpuRealtimePeriod": 0,
+          "CpuRealtimeRuntime": 0,
+          "CpusetCpus": "",
+          "CpusetMems": "",
+          "Devices": null,
+          "DeviceCgroupRules": null,
+          "DeviceRequests": null,
+          "MemoryReservation": 0,
+          "MemorySwap": 0,
+          "MemorySwappiness": null,
+          "OomKillDisable": null,
+          "PidsLimit": null,
+          "Ulimits": [
+            {
+              "Name": "nofile",
+              "Hard": 524288,
+              "Soft": 524288
+            }
+          ],
+          "CpuCount": 0,
+          "CpuPercent": 0,
+          "IOMaximumIOps": 0,
+          "IOMaximumBandwidth": 0,
+          "MaskedPaths": null,
+          "ReadonlyPaths": null
+        },
+        "Storage": {
+          "RootFS": {
+            "Snapshot": {
+              "Name": "overlayfs"
+            }
+          }
+        },
+        "Mounts": [],
+        "Config": {
+          "Hostname": "r4",
+          "Domainname": "",
+          "User": "",
+          "AttachStdin": false,
+          "AttachStdout": true,
+          "AttachStderr": true,
+          "ExposedPorts": {
+            "11443/tcp": {},
+            "1180/tcp": {},
+            "22/tcp": {},
+            "443/tcp": {},
+            "80/tcp": {},
+            "8080/tcp": {}
+          },
+          "Tty": true,
+          "OpenStdin": true,
+          "StdinOnce": false,
+          "Env": [
+            "CLAB_LABEL_CLAB_NODE_TYPE=",
+            "CLAB_LABEL_CLAB_NODE_LAB_DIR=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r4",
+            "CLAB_LABEL_CLAB_TOPO_FILE=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "CLAB_LABEL_CLAB_NODE_NAME=r4",
+            "CLAB_LABEL_CLAB_OWNER=cuong-kai",
+            "CLAB_LABEL_CLAB_NODE_LONGNAME=clab-ctn-g7-v3-r4",
+            "CLAB_INTFS=2",
+            "no_proxy=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "NO_PROXY=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CONTAINERLAB=ctn-g7-v3",
+            "CLAB_LABEL_CLAB_NODE_GROUP=",
+            "CLAB_LABEL_CLAB_NODE_KIND=linux",
+            "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+          ],
+          "Cmd": [
+            "/usr/sbin/nginx",
+            "-g",
+            "daemon off;"
+          ],
+          "Image": "ghcr.io/srl-labs/network-multitool:latest",
+          "Volumes": null,
+          "WorkingDir": "/",
+          "Entrypoint": [
+            "/bin/sh",
+            "/docker/entrypoint.sh"
+          ],
+          "Labels": {
+            "clab-mgmt-net-bridge": "br-a060cdb3cfef",
+            "clab-node-group": "",
+            "clab-node-kind": "linux",
+            "clab-node-lab-dir": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r4",
+            "clab-node-longname": "clab-ctn-g7-v3-r4",
+            "clab-node-name": "r4",
+            "clab-node-type": "",
+            "clab-owner": "cuong-kai",
+            "clab-topo-file": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "containerlab": "ctn-g7-v3"
+          }
+        },
+        "NetworkSettings": {
+          "SandboxID": "955c1509bb3a08d3fa6aafd12792fee3fb0faf7c5107151682f0e0ff11d5a8a6",
+          "SandboxKey": "/var/run/docker/netns/955c1509bb3a",
+          "Ports": {
+            "11443/tcp": null,
+            "1180/tcp": null,
+            "22/tcp": null,
+            "443/tcp": null,
+            "80/tcp": null,
+            "8080/tcp": null
+          },
+          "Networks": {
+            "clab": {
+              "IPAMConfig": {
+                "IPv4Address": "172.20.20.44",
+                "IPv6Address": "3fff:172:20:20::2c"
+              },
+              "Links": null,
+              "Aliases": null,
+              "DriverOpts": null,
+              "GwPriority": 0,
+              "NetworkID": "a060cdb3cfefabbb3ddea09cb4eb563f017314dd387d772f646b0ea682b205a2",
+              "EndpointID": "af3c13b23b816dc4e6730aa341bcb4f37f49b6134e64580aec5bd9cb26b64957",
+              "Gateway": "172.20.20.1",
+              "IPAddress": "172.20.20.44",
+              "MacAddress": "6e:bf:52:ef:33:dd",
+              "IPPrefixLen": 24,
+              "IPv6Gateway": "3fff:172:20:20::1",
+              "GlobalIPv6Address": "3fff:172:20:20::2c",
+              "GlobalIPv6PrefixLen": 64,
+              "DNSNames": [
+                "clab-ctn-g7-v3-r4",
+                "7fb92ae919d1",
+                "r4"
+              ]
+            }
+          }
+        },
+        "ImageManifestDescriptor": {
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "digest": "sha256:230cd0aa541c145aea308c7238338398a84ae07a211657687b28a0a809ee743c",
+          "size": 6728,
+          "platform": {
+            "architecture": "amd64",
+            "os": "linux"
+          }
+        }
+      }
+    ],
+    "r5": [
+      {
+        "Id": "a16fe96b2a8f011f1d68952b2566375175d18256708245af0b73997611532cb2",
+        "Created": "2026-11-24T16:39:01.259426485Z",
+        "Path": "/bin/sh",
+        "Args": [
+          "/docker/entrypoint.sh",
+          "/usr/sbin/nginx",
+          "-g",
+          "daemon off;"
+        ],
+        "State": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 3207491,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-11-24T16:39:01.369423287Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+        "ResolvConfPath": "/var/lib/docker/containers/a16fe96b2a8f011f1d68952b2566375175d18256708245af0b73997611532cb2/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/a16fe96b2a8f011f1d68952b2566375175d18256708245af0b73997611532cb2/hostname",
+        "HostsPath": "/var/lib/docker/containers/a16fe96b2a8f011f1d68952b2566375175d18256708245af0b73997611532cb2/hosts",
+        "LogPath": "/var/lib/docker/containers/a16fe96b2a8f011f1d68952b2566375175d18256708245af0b73997611532cb2/a16fe96b2a8f011f1d68952b2566375175d18256708245af0b73997611532cb2-json.log",
+        "Name": "/clab-ctn-g7-v3-r5",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "unconfined",
+        "ExecIDs": null,
+        "HostConfig": {
+          "Binds": null,
+          "ContainerIDFile": "",
+          "LogConfig": {
+            "Type": "json-file",
+            "Config": {}
+          },
+          "NetworkMode": "clab",
+          "PortBindings": {},
+          "RestartPolicy": {
+            "Name": "always",
+            "MaximumRetryCount": 0
+          },
+          "AutoRemove": false,
+          "VolumeDriver": "",
+          "VolumesFrom": null,
+          "ConsoleSize": [
+            0,
+            0
+          ],
+          "CapAdd": null,
+          "CapDrop": null,
+          "CgroupnsMode": "private",
+          "Dns": [
+            "192.168.0.1"
+          ],
+          "DnsOptions": null,
+          "DnsSearch": null,
+          "ExtraHosts": [
+            "d:172.20.20.40",
+            "d:3fff:172:20:20::28",
+            "r1:172.20.20.41",
+            "r1:3fff:172:20:20::29",
+            "r2:172.20.20.42",
+            "r2:3fff:172:20:20::2a",
+            "r3:172.20.20.43",
+            "r3:3fff:172:20:20::2b",
+            "r4:172.20.20.44",
+            "r4:3fff:172:20:20::2c",
+            "r5:172.20.20.45",
+            "r5:3fff:172:20:20::2d",
+            "s:172.20.20.46",
+            "s:3fff:172:20:20::2e"
+          ],
+          "GroupAdd": null,
+          "IpcMode": "private",
+          "Cgroup": "",
+          "Links": null,
+          "OomScoreAdj": 0,
+          "PidMode": "",
+          "Privileged": true,
+          "PublishAllPorts": false,
+          "ReadonlyRootfs": false,
+          "SecurityOpt": [
+            "label=disable"
+          ],
+          "UTSMode": "",
+          "UsernsMode": "",
+          "ShmSize": 67108864,
+          "Sysctls": {
+            "net.ipv6.conf.all.disable_ipv6": "0"
+          },
+          "Runtime": "runc",
+          "Isolation": "",
+          "CpuShares": 0,
+          "Memory": 0,
+          "NanoCpus": 0,
+          "CgroupParent": "",
+          "BlkioWeight": 0,
+          "BlkioWeightDevice": null,
+          "BlkioDeviceReadBps": null,
+          "BlkioDeviceWriteBps": null,
+          "BlkioDeviceReadIOps": null,
+          "BlkioDeviceWriteIOps": null,
+          "CpuPeriod": 0,
+          "CpuQuota": 0,
+          "CpuRealtimePeriod": 0,
+          "CpuRealtimeRuntime": 0,
+          "CpusetCpus": "",
+          "CpusetMems": "",
+          "Devices": null,
+          "DeviceCgroupRules": null,
+          "DeviceRequests": null,
+          "MemoryReservation": 0,
+          "MemorySwap": 0,
+          "MemorySwappiness": null,
+          "OomKillDisable": null,
+          "PidsLimit": null,
+          "Ulimits": [
+            {
+              "Name": "nofile",
+              "Hard": 524288,
+              "Soft": 524288
+            }
+          ],
+          "CpuCount": 0,
+          "CpuPercent": 0,
+          "IOMaximumIOps": 0,
+          "IOMaximumBandwidth": 0,
+          "MaskedPaths": null,
+          "ReadonlyPaths": null
+        },
+        "Storage": {
+          "RootFS": {
+            "Snapshot": {
+              "Name": "overlayfs"
+            }
+          }
+        },
+        "Mounts": [],
+        "Config": {
+          "Hostname": "r5",
+          "Domainname": "",
+          "User": "",
+          "AttachStdin": false,
+          "AttachStdout": true,
+          "AttachStderr": true,
+          "ExposedPorts": {
+            "11443/tcp": {},
+            "1180/tcp": {},
+            "22/tcp": {},
+            "443/tcp": {},
+            "80/tcp": {},
+            "8080/tcp": {}
+          },
+          "Tty": true,
+          "OpenStdin": true,
+          "StdinOnce": false,
+          "Env": [
+            "CLAB_LABEL_CLAB_OWNER=cuong-kai",
+            "CLAB_INTFS=2",
+            "NO_PROXY=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CLAB_NODE_LONGNAME=clab-ctn-g7-v3-r5",
+            "CLAB_LABEL_CLAB_NODE_TYPE=",
+            "CLAB_LABEL_CLAB_NODE_NAME=r5",
+            "CLAB_LABEL_CLAB_NODE_KIND=linux",
+            "CLAB_LABEL_CLAB_NODE_GROUP=",
+            "no_proxy=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CLAB_TOPO_FILE=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "CLAB_LABEL_CONTAINERLAB=ctn-g7-v3",
+            "CLAB_LABEL_CLAB_NODE_LAB_DIR=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r5",
+            "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+          ],
+          "Cmd": [
+            "/usr/sbin/nginx",
+            "-g",
+            "daemon off;"
+          ],
+          "Image": "ghcr.io/srl-labs/network-multitool:latest",
+          "Volumes": null,
+          "WorkingDir": "/",
+          "Entrypoint": [
+            "/bin/sh",
+            "/docker/entrypoint.sh"
+          ],
+          "Labels": {
+            "clab-mgmt-net-bridge": "br-a060cdb3cfef",
+            "clab-node-group": "",
+            "clab-node-kind": "linux",
+            "clab-node-lab-dir": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/r5",
+            "clab-node-longname": "clab-ctn-g7-v3-r5",
+            "clab-node-name": "r5",
+            "clab-node-type": "",
+            "clab-owner": "cuong-kai",
+            "clab-topo-file": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "containerlab": "ctn-g7-v3"
+          }
+        },
+        "NetworkSettings": {
+          "SandboxID": "72c6321c77db510e098276ace0b0d672029058884fb21ff930983297639e5e18",
+          "SandboxKey": "/var/run/docker/netns/72c6321c77db",
+          "Ports": {
+            "11443/tcp": null,
+            "1180/tcp": null,
+            "22/tcp": null,
+            "443/tcp": null,
+            "80/tcp": null,
+            "8080/tcp": null
+          },
+          "Networks": {
+            "clab": {
+              "IPAMConfig": {
+                "IPv4Address": "172.20.20.45",
+                "IPv6Address": "3fff:172:20:20::2d"
+              },
+              "Links": null,
+              "Aliases": null,
+              "DriverOpts": null,
+              "GwPriority": 0,
+              "NetworkID": "a060cdb3cfefabbb3ddea09cb4eb563f017314dd387d772f646b0ea682b205a2",
+              "EndpointID": "9a0af43bee5e2c73095ad4f58d6526773234bd2f1c8c322cab17454f55dd6754",
+              "Gateway": "172.20.20.1",
+              "IPAddress": "172.20.20.45",
+              "MacAddress": "ce:69:19:46:51:57",
+              "IPPrefixLen": 24,
+              "IPv6Gateway": "3fff:172:20:20::1",
+              "GlobalIPv6Address": "3fff:172:20:20::2d",
+              "GlobalIPv6PrefixLen": 64,
+              "DNSNames": [
+                "clab-ctn-g7-v3-r5",
+                "a16fe96b2a8f",
+                "r5"
+              ]
+            }
+          }
+        },
+        "ImageManifestDescriptor": {
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "digest": "sha256:230cd0aa541c145aea308c7238338398a84ae07a211657687b28a0a809ee743c",
+          "size": 6728,
+          "platform": {
+            "architecture": "amd64",
+            "os": "linux"
+          }
+        }
+      }
+    ],
+    "d": [
+      {
+        "Id": "252e1a1fe0a1ce7702e061a57176214b6deaee3bbf4c4ea4b282c292d710d058",
+        "Created": "2026-11-24T16:39:01.25914733Z",
+        "Path": "/bin/sh",
+        "Args": [
+          "/docker/entrypoint.sh",
+          "/usr/sbin/nginx",
+          "-g",
+          "daemon off;"
+        ],
+        "State": {
+          "Status": "running",
+          "Running": true,
+          "Paused": false,
+          "Restarting": false,
+          "OOMKilled": false,
+          "Dead": false,
+          "Pid": 3207454,
+          "ExitCode": 0,
+          "Error": "",
+          "StartedAt": "2026-11-24T16:39:01.371285181Z",
+          "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+        "ResolvConfPath": "/var/lib/docker/containers/252e1a1fe0a1ce7702e061a57176214b6deaee3bbf4c4ea4b282c292d710d058/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/252e1a1fe0a1ce7702e061a57176214b6deaee3bbf4c4ea4b282c292d710d058/hostname",
+        "HostsPath": "/var/lib/docker/containers/252e1a1fe0a1ce7702e061a57176214b6deaee3bbf4c4ea4b282c292d710d058/hosts",
+        "LogPath": "/var/lib/docker/containers/252e1a1fe0a1ce7702e061a57176214b6deaee3bbf4c4ea4b282c292d710d058/252e1a1fe0a1ce7702e061a57176214b6deaee3bbf4c4ea4b282c292d710d058-json.log",
+        "Name": "/clab-ctn-g7-v3-d",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "unconfined",
+        "ExecIDs": null,
+        "HostConfig": {
+          "Binds": null,
+          "ContainerIDFile": "",
+          "LogConfig": {
+            "Type": "json-file",
+            "Config": {}
+          },
+          "NetworkMode": "clab",
+          "PortBindings": {},
+          "RestartPolicy": {
+            "Name": "always",
+            "MaximumRetryCount": 0
+          },
+          "AutoRemove": false,
+          "VolumeDriver": "",
+          "VolumesFrom": null,
+          "ConsoleSize": [
+            0,
+            0
+          ],
+          "CapAdd": null,
+          "CapDrop": null,
+          "CgroupnsMode": "private",
+          "Dns": [
+            "192.168.0.1"
+          ],
+          "DnsOptions": null,
+          "DnsSearch": null,
+          "ExtraHosts": [
+            "d:172.20.20.40",
+            "d:3fff:172:20:20::28",
+            "r1:172.20.20.41",
+            "r1:3fff:172:20:20::29",
+            "r2:172.20.20.42",
+            "r2:3fff:172:20:20::2a",
+            "r3:172.20.20.43",
+            "r3:3fff:172:20:20::2b",
+            "r4:172.20.20.44",
+            "r4:3fff:172:20:20::2c",
+            "r5:172.20.20.45",
+            "r5:3fff:172:20:20::2d",
+            "s:172.20.20.46",
+            "s:3fff:172:20:20::2e"
+          ],
+          "GroupAdd": null,
+          "IpcMode": "private",
+          "Cgroup": "",
+          "Links": null,
+          "OomScoreAdj": 0,
+          "PidMode": "",
+          "Privileged": true,
+          "PublishAllPorts": false,
+          "ReadonlyRootfs": false,
+          "SecurityOpt": [
+            "label=disable"
+          ],
+          "UTSMode": "",
+          "UsernsMode": "",
+          "ShmSize": 67108864,
+          "Sysctls": {
+            "net.ipv6.conf.all.disable_ipv6": "0"
+          },
+          "Runtime": "runc",
+          "Isolation": "",
+          "CpuShares": 0,
+          "Memory": 0,
+          "NanoCpus": 0,
+          "CgroupParent": "",
+          "BlkioWeight": 0,
+          "BlkioWeightDevice": null,
+          "BlkioDeviceReadBps": null,
+          "BlkioDeviceWriteBps": null,
+          "BlkioDeviceReadIOps": null,
+          "BlkioDeviceWriteIOps": null,
+          "CpuPeriod": 0,
+          "CpuQuota": 0,
+          "CpuRealtimePeriod": 0,
+          "CpuRealtimeRuntime": 0,
+          "CpusetCpus": "",
+          "CpusetMems": "",
+          "Devices": null,
+          "DeviceCgroupRules": null,
+          "DeviceRequests": null,
+          "MemoryReservation": 0,
+          "MemorySwap": 0,
+          "MemorySwappiness": null,
+          "OomKillDisable": null,
+          "PidsLimit": null,
+          "Ulimits": [
+            {
+              "Name": "nofile",
+              "Hard": 524288,
+              "Soft": 524288
+            }
+          ],
+          "CpuCount": 0,
+          "CpuPercent": 0,
+          "IOMaximumIOps": 0,
+          "IOMaximumBandwidth": 0,
+          "MaskedPaths": null,
+          "ReadonlyPaths": null
+        },
+        "Storage": {
+          "RootFS": {
+            "Snapshot": {
+              "Name": "overlayfs"
+            }
+          }
+        },
+        "Mounts": [],
+        "Config": {
+          "Hostname": "d",
+          "Domainname": "",
+          "User": "",
+          "AttachStdin": false,
+          "AttachStdout": true,
+          "AttachStderr": true,
+          "ExposedPorts": {
+            "11443/tcp": {},
+            "1180/tcp": {},
+            "22/tcp": {},
+            "443/tcp": {},
+            "80/tcp": {},
+            "8080/tcp": {}
+          },
+          "Tty": true,
+          "OpenStdin": true,
+          "StdinOnce": false,
+          "Env": [
+            "CLAB_LABEL_CLAB_NODE_LONGNAME=clab-ctn-g7-v3-d",
+            "CLAB_LABEL_CLAB_NODE_KIND=linux",
+            "CLAB_LABEL_CONTAINERLAB=ctn-g7-v3",
+            "CLAB_INTFS=4",
+            "CLAB_LABEL_CLAB_NODE_GROUP=",
+            "CLAB_LABEL_CLAB_NODE_LAB_DIR=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/d",
+            "CLAB_LABEL_CLAB_OWNER=cuong-kai",
+            "CLAB_LABEL_CLAB_TOPO_FILE=/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "no_proxy=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "NO_PROXY=localhost,127.0.0.1,::1,*.local,172.20.20.0/24,3fff:172:20:20::/64,d,r1,r2,r3,r4,r5,s",
+            "CLAB_LABEL_CLAB_NODE_NAME=d",
+            "CLAB_LABEL_CLAB_NODE_TYPE=",
+            "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+          ],
+          "Cmd": [
+            "/usr/sbin/nginx",
+            "-g",
+            "daemon off;"
+          ],
+          "Image": "ghcr.io/srl-labs/network-multitool:latest",
+          "Volumes": null,
+          "WorkingDir": "/",
+          "Entrypoint": [
+            "/bin/sh",
+            "/docker/entrypoint.sh"
+          ],
+          "Labels": {
+            "clab-mgmt-net-bridge": "br-a060cdb3cfef",
+            "clab-node-group": "",
+            "clab-node-kind": "linux",
+            "clab-node-lab-dir": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/clab-ctn-g7-v3/d",
+            "clab-node-longname": "clab-ctn-g7-v3-d",
+            "clab-node-name": "d",
+            "clab-node-type": "",
+            "clab-owner": "cuong-kai",
+            "clab-topo-file": "/home/cuong-kai/Documents/ChatGPT/Đồ_án_tốt_nghiệp 2/CTN_GD7_DOI_CHUNG_V3_T10_FIX1/ctn-g7.clab.yml",
+            "containerlab": "ctn-g7-v3"
+          }
+        },
+        "NetworkSettings": {
+          "SandboxID": "4374557d2873c4b28fd83af544cad06b7cf2c22749d73891f357d4eb679f9566",
+          "SandboxKey": "/var/run/docker/netns/4374557d2873",
+          "Ports": {
+            "11443/tcp": null,
+            "1180/tcp": null,
+            "22/tcp": null,
+            "443/tcp": null,
+            "80/tcp": null,
+            "8080/tcp": null
+          },
+          "Networks": {
+            "clab": {
+              "IPAMConfig": {
+                "IPv4Address": "172.20.20.40",
+                "IPv6Address": "3fff:172:20:20::28"
+              },
+              "Links": null,
+              "Aliases": null,
+              "DriverOpts": null,
+              "GwPriority": 0,
+              "NetworkID": "a060cdb3cfefabbb3ddea09cb4eb563f017314dd387d772f646b0ea682b205a2",
+              "EndpointID": "23cf48beb02b1d268b1718e69111352827e7527b3fdc819c0a8f104a530600b1",
+              "Gateway": "172.20.20.1",
+              "IPAddress": "172.20.20.40",
+              "MacAddress": "56:a6:c1:7e:ef:37",
+              "IPPrefixLen": 24,
+              "IPv6Gateway": "3fff:172:20:20::1",
+              "GlobalIPv6Address": "3fff:172:20:20::28",
+              "GlobalIPv6PrefixLen": 64,
+              "DNSNames": [
+                "clab-ctn-g7-v3-d",
+                "252e1a1fe0a1",
+                "d"
+              ]
+            }
+          }
+        },
+        "ImageManifestDescriptor": {
+          "mediaType": "application/vnd.oci.image.manifest.v1+json",
+          "digest": "sha256:230cd0aa541c145aea308c7238338398a84ae07a211657687b28a0a809ee743c",
+          "size": 6728,
+          "platform": {
+            "architecture": "amd64",
+            "os": "linux"
+          }
+        }
+      }
+    ]
+  }
+}

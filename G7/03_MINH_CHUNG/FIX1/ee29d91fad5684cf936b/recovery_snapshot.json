@@ -1,0 +1,44 @@
+{
+  "format": "CTN-G7-T03-RECOVERY",
+  "prefix": "clab-ctn-g7-v3-",
+  "r1_id": "879bd6b331b6149ed7edaef3ee2248b64d538fbe2373cc5f8b4cb39cb1ecb61a",
+  "r1_image": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+  "kernel": "7.0.0-43-generic",
+  "route": [
+    {
+      "dst": "10.0.99.2",
+      "flags": [],
+      "nexthops": [
+        {
+          "gateway": "10.0.12.2",
+          "dev": "eth2",
+          "weight": 1,
+          "flags": []
+        },
+        {
+          "gateway": "10.0.13.2",
+          "dev": "eth3",
+          "weight": 1,
+          "flags": []
+        },
+        {
+          "gateway": "10.0.14.2",
+          "dev": "eth4",
+          "weight": 1,
+          "flags": []
+        },
+        {
+          "gateway": "10.0.15.2",
+          "dev": "eth5",
+          "weight": 1,
+          "flags": []
+        }
+      ]
+    }
+  ],
+  "sysctls": {
+    "fib_multipath_hash_policy": "0",
+    "fib_multipath_hash_fields": "7",
+    "fib_multipath_hash_seed": "0"
+  }
+}

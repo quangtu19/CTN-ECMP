@@ -1,0 +1,22 @@
+{
+  "hash_seeds": [
+    12345,
+    23456,
+    34567
+  ],
+  "seed_start": 8001,
+  "n": 4,
+  "targets": [
+    "equal4"
+  ],
+  "epsilons": [
+    0.02
+  ],
+  "priors": [
+    "uniform"
+  ],
+  "catalog": 120,
+  "holdout": 24,
+  "kind": "map",
+  "map_flows": 256
+}

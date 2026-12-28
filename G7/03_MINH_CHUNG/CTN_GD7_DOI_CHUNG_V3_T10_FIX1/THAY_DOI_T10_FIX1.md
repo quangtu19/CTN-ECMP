@@ -1,0 +1,11 @@
+# T10 FIX1 — Lỗi file khóa giữa tài khoản thường và sudo
+
+Log REAL_20261124_233121 dừng tại setup_lab.sh trước Docker setup và acquisition: Permission denied mở /tmp/ctn_g7_v3.lock. File cũ thuộc tài khoản thường mode0600, fs.protected_regular=2. Shell redirection > mở O_CREAT/TRUNC trong sticky /tmp, Linux từ chối root mở theo cách đó. g7.py cũ cũng dùng O_CREAT cho file đã tồn tại. Test khóa hai tiến trình cùng user trước T05 chưa bao phủ chuyển quyền user/root; vì vậy kết quả T05 không xác nhận trường hợp này. Giữ gói T09 và output sự cố, không xóa lock hoặc giảm bảo vệ kernel.
+
+lab_lock.py mới dùng open O_RDONLY/NOFOLLOW không O_CREAT khi file đã có. File mới tạo O_EXCL và mode0644 để user/root đọc được, không truncation/unlink/thay inode. flock exclusive trên descriptor đọc là hành vi Linux được kiểm tra. Giữ path cũ để vẫn đồng bộ với các tiến trình cũ nếu có. Kiểm tra regular file, một hardlink và inode pathname khớp descriptor. Quyền lock chỉ phục vụ phối hợp lab local, không chống user độc hại giữ/thay file khóa; nếu đường dẫn bị thay phải dừng điều tra.
+
+setup_lab.sh dùng cùng helper, helper giữ FD và truyền cho setup_lab_locked.sh. Body kiểm tra có FD của đúng inode; không gọi trực tiếp body. Lệnh setup và acquisition/recovery có cùng flock, khóa không bị bỏ bằng cách đổi tên đường dẫn. Recovery giữ import lock từ g7.py nên tự dùng helper mới. Không sửa thuật toán, pool, budget, model hoặc ground truth.
+
+Bộ test thêm 5 ca về file0600 không truncate, file0644 mới, xung đột subprocess, loại symlink/FIFO/hardlink và child kế thừa FD. check_sudo_lock.py cần chạy từ tài khoản thường trong Terminal sau sudo -v: root phải bị chặn khi user giữ, root mở được sau khi user nhả, user mở được file0644 do root tạo. Phép kiểm tra root này chưa thể chạy trong môi trường công cụ có no-new-privileges; script Terminal mới bắt buộc kiểm tra trước setup. Không ghi FIX1 đạt môi trường thật khi chưa có log đó.
+
+Measurement schema vẫn T04, phiên gói/campaign nhận dạng bằng checksum mới. Lượt lỗi cũ chưa có pilot folder nên tạo output mới, không sửa nội dung log cũ. History receipt T09 dùng cùng replay code/input nên kiểm tra lại được, không cần chạy lại toàn bộ history nếu receipt vẫn khớp. Full tiếp theo phải dùng pilot thật của chính gói FIX1 này; pilot synthetic cũ không đáp ứng.

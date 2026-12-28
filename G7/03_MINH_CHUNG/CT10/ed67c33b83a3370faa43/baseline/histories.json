@@ -1,0 +1,221 @@
+{
+  "random": {
+    "history": {
+      "2": {
+        "posterior": {
+          "H_L3": 0.4693077397532048,
+          "H_SPORT": 0.030692260246795236,
+          "H_DPORT": 0.4693077397532048,
+          "H_BOTH": 0.030692260246795236
+        },
+        "selection_total_s": 5.4476e-05,
+        "update_total_s": 0.000168736,
+        "capture_total_s": 0.19534632899999999,
+        "timing_end_ns": 2518761499,
+        "training_elapsed_s": 0.200323765
+      },
+      "4": {
+        "posterior": {
+          "H_L3": 0.4979023979437532,
+          "H_SPORT": 0.0020976020562468215,
+          "H_DPORT": 0.4979023979437532,
+          "H_BOTH": 0.0020976020562468215
+        },
+        "selection_total_s": 0.00011761199999999998,
+        "update_total_s": 0.000349695,
+        "capture_total_s": 0.389933764,
+        "timing_end_ns": 2718853042,
+        "training_elapsed_s": 0.400415308
+      },
+      "8": {
+        "posterior": {
+          "H_L3": 0.9838306527903109,
+          "H_SPORT": 6.675447230773237e-05,
+          "H_DPORT": 0.01608539329589219,
+          "H_BOTH": 1.719944148916118e-05
+        },
+        "selection_total_s": 0.00025268299999999997,
+        "update_total_s": 0.000759172,
+        "capture_total_s": 0.7791213459999999,
+        "timing_end_ns": 3118735323,
+        "training_elapsed_s": 0.800297589
+      },
+      "16": {
+        "posterior": {
+          "H_L3": 0.9999824985801701,
+          "H_SPORT": 2.8153601498868424e-07,
+          "H_DPORT": 1.721958278017577e-05,
+          "H_BOTH": 3.0103474175704925e-10
+        },
+        "selection_total_s": 0.000505157,
+        "update_total_s": 0.0015596920000000001,
+        "capture_total_s": 1.55831414,
+        "timing_end_ns": 3918891833,
+        "training_elapsed_s": 1.600454099
+      },
+      "32": {
+        "posterior": {
+          "H_L3": 0.9999999988316925,
+          "H_SPORT": 1.295968524516063e-15,
+          "H_DPORT": 1.1683061749368736e-09,
+          "H_BOTH": 8.926571143031847e-20
+        },
+        "selection_total_s": 0.0009744900000000002,
+        "update_total_s": 0.0036846110000000004,
+        "capture_total_s": 3.1150666360000003,
+        "timing_end_ns": 5519054555,
+        "training_elapsed_s": 3.200616821
+      }
+    },
+    "configure_s": 0.715311445,
+    "baseline_s": 0.278851493,
+    "initialization_s": 1.9136e-05,
+    "sanity_s": 0.599818079
+  },
+  "sequential": {
+    "history": {
+      "2": {
+        "posterior": {
+          "H_L3": 0.6357067880334353,
+          "H_SPORT": 0.16135930958237824,
+          "H_DPORT": 0.16135930958237824,
+          "H_BOTH": 0.04157459280180826
+        },
+        "selection_total_s": 0.00011272300000000001,
+        "update_total_s": 0.00018179600000000002,
+        "capture_total_s": 0.194655951,
+        "timing_end_ns": 9819022487,
+        "training_elapsed_s": 0.200181848
+      },
+      "4": {
+        "posterior": {
+          "H_L3": 0.9216742998073507,
+          "H_SPORT": 0.015070316823464103,
+          "H_DPORT": 0.05937248199242949,
+          "H_BOTH": 0.0038829013767556686
+        },
+        "selection_total_s": 0.00021518000000000004,
+        "update_total_s": 0.00037092500000000003,
+        "capture_total_s": 0.38916719099999997,
+        "timing_end_ns": 10019104741,
+        "training_elapsed_s": 0.400264102
+      },
+      "8": {
+        "posterior": {
+          "H_L3": 0.9978805803622254,
+          "H_SPORT": 0.0010509872869117255,
+          "H_DPORT": 0.0010509872869117255,
+          "H_BOTH": 1.7445063951233008e-05
+        },
+        "selection_total_s": 0.0004529190000000001,
+        "update_total_s": 0.000844448,
+        "capture_total_s": 0.7778558990000001,
+        "timing_end_ns": 10419159390,
+        "training_elapsed_s": 0.800318751
+      },
+      "16": {
+        "posterior": {
+          "H_L3": 0.9999986088886399,
+          "H_SPORT": 2.8154055070011233e-07,
+          "H_DPORT": 1.1092697697583857e-06,
+          "H_BOTH": 3.010395916044782e-10
+        },
+        "selection_total_s": 0.0009411080000000002,
+        "update_total_s": 0.001827458,
+        "capture_total_s": 1.554951574,
+        "timing_end_ns": 11219114059,
+        "training_elapsed_s": 1.60027342
+      },
+      "32": {
+        "posterior": {
+          "H_L3": 0.9999999999993754,
+          "H_SPORT": 3.123052907548229e-13,
+          "H_DPORT": 3.123052907548229e-13,
+          "H_BOTH": 8.926571153455249e-20
+        },
+        "selection_total_s": 0.0016054370000000006,
+        "update_total_s": 0.0038885379999999995,
+        "capture_total_s": 3.111657838,
+        "timing_end_ns": 12818913957,
+        "training_elapsed_s": 3.200073318
+      }
+    },
+    "configure_s": 0.691144537,
+    "baseline_s": 0.281670769,
+    "initialization_s": 2.1511e-05,
+    "sanity_s": 0.599857539
+  },
+  "eig": {
+    "history": {
+      "2": {
+        "posterior": {
+          "H_L3": 0.6357067880334353,
+          "H_SPORT": 0.16135930958237824,
+          "H_DPORT": 0.16135930958237824,
+          "H_BOTH": 0.04157459280180826
+        },
+        "selection_total_s": 0.000318196,
+        "update_total_s": 0.000115937,
+        "capture_total_s": 0.194819938,
+        "timing_end_ns": 17118442099,
+        "training_elapsed_s": 0.19962277
+      },
+      "4": {
+        "posterior": {
+          "H_L3": 0.9643992758132603,
+          "H_SPORT": 0.01576891384935334,
+          "H_DPORT": 0.01576891384935334,
+          "H_BOTH": 0.004062896488032912
+        },
+        "selection_total_s": 0.00060224,
+        "update_total_s": 0.000232921,
+        "capture_total_s": 0.38986148099999995,
+        "timing_end_ns": 17318490480,
+        "training_elapsed_s": 0.399671151
+      },
+      "8": {
+        "posterior": {
+          "H_L3": 0.9998468381698568,
+          "H_SPORT": 6.784119592257617e-05,
+          "H_DPORT": 6.784119592257617e-05,
+          "H_BOTH": 1.7479438298097533e-05
+        },
+        "selection_total_s": 0.0013118960000000001,
+        "update_total_s": 0.000569206,
+        "capture_total_s": 0.779236657,
+        "timing_end_ns": 17718816462,
+        "training_elapsed_s": 0.799997133
+      },
+      "16": {
+        "posterior": {
+          "H_L3": 0.999999997362167,
+          "H_SPORT": 1.168396485222895e-09,
+          "H_DPORT": 1.168396485222895e-09,
+          "H_BOTH": 3.010400095905633e-10
+        },
+        "selection_total_s": 0.0027528580000000004,
+        "update_total_s": 0.00129255,
+        "capture_total_s": 1.5571752459999997,
+        "timing_end_ns": 18518678941,
+        "training_elapsed_s": 1.599859612
+      },
+      "32": {
+        "posterior": {
+          "H_L3": 0.9999999999999948,
+          "H_SPORT": 5.106115992558776e-15,
+          "H_DPORT": 8.348376188707596e-17,
+          "H_BOTH": 8.926571153460777e-20
+        },
+        "selection_total_s": 0.0060712890000000005,
+        "update_total_s": 0.003441561,
+        "capture_total_s": 3.108147902,
+        "timing_end_ns": 20118846831,
+        "training_elapsed_s": 3.200027502
+      }
+    },
+    "configure_s": 0.701733357,
+    "baseline_s": 0.269058374,
+    "initialization_s": 2.0813e-05,
+    "sanity_s": 0.600121398
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "hash_seeds": [
+    12345,
+    23456,
+    34567
+  ],
+  "seed_start": 2001,
+  "n": 10,
+  "targets": [
+    "remove_eth2",
+    "remove_eth4",
+    "remove_eth5"
+  ],
+  "epsilons": [
+    0.02
+  ],
+  "priors": [
+    "uniform"
+  ],
+  "catalog": 120,
+  "holdout": 24
+}

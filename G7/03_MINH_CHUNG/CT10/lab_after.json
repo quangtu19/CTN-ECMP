@@ -1,0 +1,36 @@
+{
+  "route": {
+    "dst": "10.0.99.2/32",
+    "type": "unicast",
+    "table": "main",
+    "protocol": "boot",
+    "scope": "global",
+    "nexthops": [
+      {
+        "dev": "eth2",
+        "gateway": "10.0.12.2",
+        "weight": 1
+      },
+      {
+        "dev": "eth3",
+        "gateway": "10.0.13.2",
+        "weight": 1
+      },
+      {
+        "dev": "eth4",
+        "gateway": "10.0.14.2",
+        "weight": 1
+      },
+      {
+        "dev": "eth5",
+        "gateway": "10.0.15.2",
+        "weight": 1
+      }
+    ]
+  },
+  "sysctls": {
+    "fib_multipath_hash_fields": "7",
+    "fib_multipath_hash_seed": "0",
+    "fib_multipath_hash_policy": "0"
+  }
+}

@@ -1,0 +1,76 @@
+name: ctn-ecmp
+
+topology:
+  nodes:
+    s:
+      kind: linux
+      image: ctn-host:stage1
+      exec:
+        - ip address add 10.0.1.2/30 dev eth1
+        - ip route replace 10.0.99.2/32 via 10.0.1.1 dev eth1
+
+    r1:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+      startup-config: frr/r1.conf
+      enforce-startup-config: true
+      sysctls:
+        net.ipv4.conf.all.rp_filter: 0
+        net.ipv4.conf.default.rp_filter: 0
+        net.ipv4.fib_multipath_hash_policy: 0
+      exec:
+        - ip address add 10.0.1.1/30 dev eth1
+        - ip address add 10.0.12.1/30 dev eth2
+        - ip address add 10.0.13.1/30 dev eth3
+        - sysctl -w net.ipv4.conf.eth1.rp_filter=0
+        - sysctl -w net.ipv4.conf.eth2.rp_filter=0
+        - sysctl -w net.ipv4.conf.eth3.rp_filter=0
+
+    r2:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+      startup-config: frr/r2.conf
+      enforce-startup-config: true
+      sysctls:
+        net.ipv4.conf.all.rp_filter: 0
+        net.ipv4.conf.default.rp_filter: 0
+      exec:
+        - ip address add 10.0.12.2/30 dev eth1
+        - ip address add 10.0.24.1/30 dev eth2
+        - sysctl -w net.ipv4.conf.eth1.rp_filter=0
+        - sysctl -w net.ipv4.conf.eth2.rp_filter=0
+
+    r3:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+      startup-config: frr/r3.conf
+      enforce-startup-config: true
+      sysctls:
+        net.ipv4.conf.all.rp_filter: 0
+        net.ipv4.conf.default.rp_filter: 0
+      exec:
+        - ip address add 10.0.13.2/30 dev eth1
+        - ip address add 10.0.34.1/30 dev eth2
+        - sysctl -w net.ipv4.conf.eth1.rp_filter=0
+        - sysctl -w net.ipv4.conf.eth2.rp_filter=0
+
+    d:
+      kind: linux
+      image: ctn-host:stage1
+      sysctls:
+        net.ipv4.conf.all.rp_filter: 0
+        net.ipv4.conf.default.rp_filter: 0
+      exec:
+        - ip address add 10.0.24.2/30 dev eth1
+        - ip address add 10.0.34.2/30 dev eth2
+        - ip address add 10.0.99.2/32 dev lo
+        - ip route replace 10.0.1.0/30 via 10.0.24.1 dev eth1
+        - sysctl -w net.ipv4.conf.eth1.rp_filter=0
+        - sysctl -w net.ipv4.conf.eth2.rp_filter=0
+
+  links:
+    - endpoints: ["s:eth1", "r1:eth1"]
+    - endpoints: ["r1:eth2", "r2:eth1"]
+    - endpoints: ["r1:eth3", "r3:eth1"]
+    - endpoints: ["r2:eth2", "d:eth1"]
+    - endpoints: ["r3:eth2", "d:eth2"]

@@ -1,0 +1,726 @@
+{
+  "training": [
+    {
+      "flow_id": 1,
+      "group": "sport",
+      "sport": 52347,
+      "dport": 33434
+    },
+    {
+      "flow_id": 2,
+      "group": "sport",
+      "sport": 57373,
+      "dport": 33434
+    },
+    {
+      "flow_id": 3,
+      "group": "sport",
+      "sport": 60274,
+      "dport": 33434
+    },
+    {
+      "flow_id": 4,
+      "group": "sport",
+      "sport": 48885,
+      "dport": 33434
+    },
+    {
+      "flow_id": 5,
+      "group": "sport",
+      "sport": 52322,
+      "dport": 33434
+    },
+    {
+      "flow_id": 6,
+      "group": "sport",
+      "sport": 50162,
+      "dport": 33434
+    },
+    {
+      "flow_id": 7,
+      "group": "sport",
+      "sport": 57261,
+      "dport": 33434
+    },
+    {
+      "flow_id": 8,
+      "group": "sport",
+      "sport": 49967,
+      "dport": 33434
+    },
+    {
+      "flow_id": 9,
+      "group": "sport",
+      "sport": 44531,
+      "dport": 33434
+    },
+    {
+      "flow_id": 10,
+      "group": "sport",
+      "sport": 48898,
+      "dport": 33434
+    },
+    {
+      "flow_id": 11,
+      "group": "sport",
+      "sport": 45563,
+      "dport": 33434
+    },
+    {
+      "flow_id": 12,
+      "group": "sport",
+      "sport": 55742,
+      "dport": 33434
+    },
+    {
+      "flow_id": 13,
+      "group": "sport",
+      "sport": 54120,
+      "dport": 33434
+    },
+    {
+      "flow_id": 14,
+      "group": "sport",
+      "sport": 60974,
+      "dport": 33434
+    },
+    {
+      "flow_id": 15,
+      "group": "sport",
+      "sport": 46357,
+      "dport": 33434
+    },
+    {
+      "flow_id": 16,
+      "group": "sport",
+      "sport": 41468,
+      "dport": 33434
+    },
+    {
+      "flow_id": 17,
+      "group": "sport",
+      "sport": 43760,
+      "dport": 33434
+    },
+    {
+      "flow_id": 18,
+      "group": "sport",
+      "sport": 43253,
+      "dport": 33434
+    },
+    {
+      "flow_id": 19,
+      "group": "sport",
+      "sport": 59178,
+      "dport": 33434
+    },
+    {
+      "flow_id": 20,
+      "group": "sport",
+      "sport": 52596,
+      "dport": 33434
+    },
+    {
+      "flow_id": 21,
+      "group": "sport",
+      "sport": 41310,
+      "dport": 33434
+    },
+    {
+      "flow_id": 22,
+      "group": "sport",
+      "sport": 47233,
+      "dport": 33434
+    },
+    {
+      "flow_id": 23,
+      "group": "sport",
+      "sport": 52240,
+      "dport": 33434
+    },
+    {
+      "flow_id": 24,
+      "group": "sport",
+      "sport": 55656,
+      "dport": 33434
+    },
+    {
+      "flow_id": 25,
+      "group": "sport",
+      "sport": 49758,
+      "dport": 33434
+    },
+    {
+      "flow_id": 26,
+      "group": "sport",
+      "sport": 57953,
+      "dport": 33434
+    },
+    {
+      "flow_id": 27,
+      "group": "sport",
+      "sport": 49013,
+      "dport": 33434
+    },
+    {
+      "flow_id": 28,
+      "group": "sport",
+      "sport": 46363,
+      "dport": 33434
+    },
+    {
+      "flow_id": 29,
+      "group": "sport",
+      "sport": 58565,
+      "dport": 33434
+    },
+    {
+      "flow_id": 30,
+      "group": "sport",
+      "sport": 45604,
+      "dport": 33434
+    },
+    {
+      "flow_id": 31,
+      "group": "sport",
+      "sport": 58528,
+      "dport": 33434
+    },
+    {
+      "flow_id": 32,
+      "group": "sport",
+      "sport": 41002,
+      "dport": 33434
+    },
+    {
+      "flow_id": 41,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 36831
+    },
+    {
+      "flow_id": 42,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 44625
+    },
+    {
+      "flow_id": 43,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 36540
+    },
+    {
+      "flow_id": 44,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 42813
+    },
+    {
+      "flow_id": 45,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 51368
+    },
+    {
+      "flow_id": 46,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 44057
+    },
+    {
+      "flow_id": 47,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 40169
+    },
+    {
+      "flow_id": 48,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 53871
+    },
+    {
+      "flow_id": 49,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 45955
+    },
+    {
+      "flow_id": 50,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 46963
+    },
+    {
+      "flow_id": 51,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 39917
+    },
+    {
+      "flow_id": 52,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 42136
+    },
+    {
+      "flow_id": 53,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 46375
+    },
+    {
+      "flow_id": 54,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 45813
+    },
+    {
+      "flow_id": 55,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 35372
+    },
+    {
+      "flow_id": 56,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 42572
+    },
+    {
+      "flow_id": 57,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 49713
+    },
+    {
+      "flow_id": 58,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 52129
+    },
+    {
+      "flow_id": 59,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 50122
+    },
+    {
+      "flow_id": 60,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 53270
+    },
+    {
+      "flow_id": 61,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 35716
+    },
+    {
+      "flow_id": 62,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 42359
+    },
+    {
+      "flow_id": 63,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 51591
+    },
+    {
+      "flow_id": 64,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 52812
+    },
+    {
+      "flow_id": 65,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 49580
+    },
+    {
+      "flow_id": 66,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 45063
+    },
+    {
+      "flow_id": 67,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 53240
+    },
+    {
+      "flow_id": 68,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 48307
+    },
+    {
+      "flow_id": 69,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 47551
+    },
+    {
+      "flow_id": 70,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 44722
+    },
+    {
+      "flow_id": 71,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 37161
+    },
+    {
+      "flow_id": 72,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 44193
+    },
+    {
+      "flow_id": 81,
+      "group": "both",
+      "sport": 49288,
+      "dport": 42312
+    },
+    {
+      "flow_id": 82,
+      "group": "both",
+      "sport": 41155,
+      "dport": 44154
+    },
+    {
+      "flow_id": 83,
+      "group": "both",
+      "sport": 44387,
+      "dport": 49854
+    },
+    {
+      "flow_id": 84,
+      "group": "both",
+      "sport": 60002,
+      "dport": 43453
+    },
+    {
+      "flow_id": 85,
+      "group": "both",
+      "sport": 59628,
+      "dport": 45702
+    },
+    {
+      "flow_id": 86,
+      "group": "both",
+      "sport": 54053,
+      "dport": 41604
+    },
+    {
+      "flow_id": 87,
+      "group": "both",
+      "sport": 46724,
+      "dport": 46002
+    },
+    {
+      "flow_id": 88,
+      "group": "both",
+      "sport": 52284,
+      "dport": 47872
+    },
+    {
+      "flow_id": 89,
+      "group": "both",
+      "sport": 48498,
+      "dport": 41007
+    },
+    {
+      "flow_id": 90,
+      "group": "both",
+      "sport": 57635,
+      "dport": 48497
+    },
+    {
+      "flow_id": 91,
+      "group": "both",
+      "sport": 45199,
+      "dport": 39902
+    },
+    {
+      "flow_id": 92,
+      "group": "both",
+      "sport": 57576,
+      "dport": 44658
+    },
+    {
+      "flow_id": 93,
+      "group": "both",
+      "sport": 44875,
+      "dport": 53984
+    },
+    {
+      "flow_id": 94,
+      "group": "both",
+      "sport": 43627,
+      "dport": 44360
+    },
+    {
+      "flow_id": 95,
+      "group": "both",
+      "sport": 43912,
+      "dport": 50073
+    },
+    {
+      "flow_id": 96,
+      "group": "both",
+      "sport": 52422,
+      "dport": 36218
+    },
+    {
+      "flow_id": 97,
+      "group": "both",
+      "sport": 42157,
+      "dport": 38066
+    },
+    {
+      "flow_id": 98,
+      "group": "both",
+      "sport": 43924,
+      "dport": 35484
+    },
+    {
+      "flow_id": 99,
+      "group": "both",
+      "sport": 49881,
+      "dport": 38315
+    },
+    {
+      "flow_id": 100,
+      "group": "both",
+      "sport": 43145,
+      "dport": 39391
+    },
+    {
+      "flow_id": 101,
+      "group": "both",
+      "sport": 56797,
+      "dport": 43654
+    },
+    {
+      "flow_id": 102,
+      "group": "both",
+      "sport": 42695,
+      "dport": 36642
+    },
+    {
+      "flow_id": 103,
+      "group": "both",
+      "sport": 41332,
+      "dport": 44155
+    },
+    {
+      "flow_id": 104,
+      "group": "both",
+      "sport": 57066,
+      "dport": 48049
+    },
+    {
+      "flow_id": 105,
+      "group": "both",
+      "sport": 53456,
+      "dport": 43570
+    },
+    {
+      "flow_id": 106,
+      "group": "both",
+      "sport": 43144,
+      "dport": 43238
+    },
+    {
+      "flow_id": 107,
+      "group": "both",
+      "sport": 42524,
+      "dport": 48634
+    },
+    {
+      "flow_id": 108,
+      "group": "both",
+      "sport": 60625,
+      "dport": 46901
+    },
+    {
+      "flow_id": 109,
+      "group": "both",
+      "sport": 60273,
+      "dport": 43601
+    },
+    {
+      "flow_id": 110,
+      "group": "both",
+      "sport": 59639,
+      "dport": 36412
+    },
+    {
+      "flow_id": 111,
+      "group": "both",
+      "sport": 51699,
+      "dport": 53474
+    },
+    {
+      "flow_id": 112,
+      "group": "both",
+      "sport": 44046,
+      "dport": 35990
+    }
+  ],
+  "holdout": [
+    {
+      "flow_id": 33,
+      "group": "sport",
+      "sport": 57298,
+      "dport": 33434
+    },
+    {
+      "flow_id": 34,
+      "group": "sport",
+      "sport": 50517,
+      "dport": 33434
+    },
+    {
+      "flow_id": 35,
+      "group": "sport",
+      "sport": 50009,
+      "dport": 33434
+    },
+    {
+      "flow_id": 36,
+      "group": "sport",
+      "sport": 56092,
+      "dport": 33434
+    },
+    {
+      "flow_id": 37,
+      "group": "sport",
+      "sport": 54279,
+      "dport": 33434
+    },
+    {
+      "flow_id": 38,
+      "group": "sport",
+      "sport": 47204,
+      "dport": 33434
+    },
+    {
+      "flow_id": 39,
+      "group": "sport",
+      "sport": 54887,
+      "dport": 33434
+    },
+    {
+      "flow_id": 40,
+      "group": "sport",
+      "sport": 58831,
+      "dport": 33434
+    },
+    {
+      "flow_id": 73,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 35518
+    },
+    {
+      "flow_id": 74,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 48935
+    },
+    {
+      "flow_id": 75,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 40703
+    },
+    {
+      "flow_id": 76,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 46345
+    },
+    {
+      "flow_id": 77,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 37581
+    },
+    {
+      "flow_id": 78,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 39243
+    },
+    {
+      "flow_id": 79,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 40450
+    },
+    {
+      "flow_id": 80,
+      "group": "dport",
+      "sport": 40000,
+      "dport": 52762
+    },
+    {
+      "flow_id": 113,
+      "group": "both",
+      "sport": 47414,
+      "dport": 39955
+    },
+    {
+      "flow_id": 114,
+      "group": "both",
+      "sport": 52386,
+      "dport": 49971
+    },
+    {
+      "flow_id": 115,
+      "group": "both",
+      "sport": 52811,
+      "dport": 53991
+    },
+    {
+      "flow_id": 116,
+      "group": "both",
+      "sport": 53128,
+      "dport": 45256
+    },
+    {
+      "flow_id": 117,
+      "group": "both",
+      "sport": 59972,
+      "dport": 49584
+    },
+    {
+      "flow_id": 118,
+      "group": "both",
+      "sport": 42141,
+      "dport": 47733
+    },
+    {
+      "flow_id": 119,
+      "group": "both",
+      "sport": 52908,
+      "dport": 48344
+    },
+    {
+      "flow_id": 120,
+      "group": "both",
+      "sport": 57607,
+      "dport": 54517
+    }
+  ]
+}

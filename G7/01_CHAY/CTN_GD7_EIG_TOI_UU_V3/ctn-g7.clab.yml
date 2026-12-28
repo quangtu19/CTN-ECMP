@@ -1,0 +1,26 @@
+# CTN Phase 6 — isolated 4-next-hop ECMP laboratory.
+# Data-plane addressing deliberately extends the Phase 3/4 layout.
+name: ctn-g7-v3
+
+topology:
+  defaults:
+    kind: linux
+    image: ghcr.io/srl-labs/network-multitool:latest
+  nodes:
+    s: {}
+    r1: {}
+    r2: {}
+    r3: {}
+    r4: {}
+    r5: {}
+    d: {}
+  links:
+    - endpoints: ["s:eth1", "r1:eth1"]
+    - endpoints: ["r1:eth2", "r2:eth1"]
+    - endpoints: ["r1:eth3", "r3:eth1"]
+    - endpoints: ["r1:eth4", "r4:eth1"]
+    - endpoints: ["r1:eth5", "r5:eth1"]
+    - endpoints: ["r2:eth2", "d:eth1"]
+    - endpoints: ["r3:eth2", "d:eth2"]
+    - endpoints: ["r4:eth2", "d:eth3"]
+    - endpoints: ["r5:eth2", "d:eth4"]

@@ -1,0 +1,85 @@
+{
+  "restored": true,
+  "configuration_restored": true,
+  "steps": [
+    {
+      "step": "capture.close",
+      "ok": true
+    },
+    {
+      "step": "route.restore",
+      "ok": true
+    },
+    {
+      "step": "sysctl.restore.fib_multipath_hash_fields",
+      "ok": true
+    },
+    {
+      "step": "sysctl.restore.fib_multipath_hash_seed",
+      "ok": true
+    },
+    {
+      "step": "sysctl.restore.fib_multipath_hash_policy",
+      "ok": true
+    },
+    {
+      "step": "route.readback",
+      "ok": true
+    },
+    {
+      "step": "sysctl.readback.fib_multipath_hash_fields",
+      "ok": true
+    },
+    {
+      "step": "sysctl.readback.fib_multipath_hash_seed",
+      "ok": true
+    },
+    {
+      "step": "sysctl.readback.fib_multipath_hash_policy",
+      "ok": true
+    },
+    {
+      "step": "route.compare",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "deferred_signals": [],
+  "route": [
+    {
+      "dst": "10.0.99.2",
+      "flags": [],
+      "nexthops": [
+        {
+          "gateway": "10.0.12.2",
+          "dev": "eth2",
+          "weight": 1,
+          "flags": []
+        },
+        {
+          "gateway": "10.0.13.2",
+          "dev": "eth3",
+          "weight": 1,
+          "flags": []
+        },
+        {
+          "gateway": "10.0.14.2",
+          "dev": "eth4",
+          "weight": 1,
+          "flags": []
+        },
+        {
+          "gateway": "10.0.15.2",
+          "dev": "eth5",
+          "weight": 1,
+          "flags": []
+        }
+      ]
+    }
+  ],
+  "sysctls": {
+    "fib_multipath_hash_fields": "7",
+    "fib_multipath_hash_seed": "0",
+    "fib_multipath_hash_policy": "0"
+  }
+}

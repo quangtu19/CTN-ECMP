@@ -1,0 +1,23 @@
+{
+  "hash_seeds": [
+    12345,
+    23456,
+    34567
+  ],
+  "seed_start": 4001,
+  "n": 10,
+  "targets": [
+    "ood_weight",
+    "ood_remove2",
+    "ood_reseed",
+    "ood_reverse"
+  ],
+  "epsilons": [
+    0.02
+  ],
+  "priors": [
+    "uniform"
+  ],
+  "catalog": 120,
+  "holdout": 24
+}

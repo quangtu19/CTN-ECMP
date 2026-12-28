@@ -1,0 +1,69 @@
+{
+  "scope": "COMPUTE_ONLY_ON_RECORDED_CONTEXTS",
+  "python": "3.14.4",
+  "kernel": "7.0.0-43-generic",
+  "cases_sha256": "8dde74d8a792cc5b4a4ccb109c18a407dbfff8c6fcce266569fb123c0588c3c7",
+  "model_sha256": {
+    "FIX1": "3b037c9b20ac9f79799b8d025e6931a5a7b97fc46da2a3bcd489f89e76ce1da4",
+    "V1": "791399937856256b1bfda5df90525d39ac175a252045841fabb0c85f0439d5da",
+    "V2": "b953a829012611671cd194d38de4ce99a556b7bb232b8532404de6f2426ec452"
+  },
+  "repetitions": 12,
+  "rows": 6912,
+  "permutations_per_context": 6,
+  "rng_initialization_outside_timer": true,
+  "summary": [
+    {
+      "k": 2,
+      "contexts": 96,
+      "baseline": "FIX1",
+      "baseline_median_ms": 4.45751175,
+      "v2_median_ms": 0.10603625,
+      "median_speedup": 42.55954138141512,
+      "iqr_speedup": [
+        38.54353483340843,
+        45.72025988187072
+      ],
+      "faster_contexts": 96
+    },
+    {
+      "k": 2,
+      "contexts": 96,
+      "baseline": "V1",
+      "baseline_median_ms": 0.40801075,
+      "v2_median_ms": 0.10603625,
+      "median_speedup": 3.8983490846433515,
+      "iqr_speedup": [
+        2.964082234311671,
+        5.12024283806905
+      ],
+      "faster_contexts": 96
+    },
+    {
+      "k": 4,
+      "contexts": 96,
+      "baseline": "FIX1",
+      "baseline_median_ms": 12.01950675,
+      "v2_median_ms": 0.12952,
+      "median_speedup": 92.4809445512299,
+      "iqr_speedup": [
+        77.82915414321624,
+        112.52724129203148
+      ],
+      "faster_contexts": 96
+    },
+    {
+      "k": 4,
+      "contexts": 96,
+      "baseline": "V1",
+      "baseline_median_ms": 0.4841725,
+      "v2_median_ms": 0.12952,
+      "median_speedup": 3.788355293565435,
+      "iqr_speedup": [
+        2.9192243230666834,
+        4.852963451186849
+      ],
+      "faster_contexts": 96
+    }
+  ]
+}

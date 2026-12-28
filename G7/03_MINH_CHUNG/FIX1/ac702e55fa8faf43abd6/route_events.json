@@ -1,0 +1,236 @@
+[
+  {
+    "mode": "sequential",
+    "phase": "before",
+    "route": [
+      {
+        "dst": "10.0.99.2",
+        "flags": [],
+        "nexthops": [
+          {
+            "gateway": "10.0.12.2",
+            "dev": "eth2",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.13.2",
+            "dev": "eth3",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.14.2",
+            "dev": "eth4",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.15.2",
+            "dev": "eth5",
+            "weight": 1,
+            "flags": []
+          }
+        ]
+      }
+    ],
+    "policy": "3",
+    "fields": "55",
+    "hash_seed": 12345
+  },
+  {
+    "mode": "sequential",
+    "phase": "after",
+    "route": [
+      {
+        "dst": "10.0.99.2",
+        "flags": [],
+        "nexthops": [
+          {
+            "gateway": "10.0.12.2",
+            "dev": "eth2",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.13.2",
+            "dev": "eth3",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.14.2",
+            "dev": "eth4",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.15.2",
+            "dev": "eth5",
+            "weight": 1,
+            "flags": []
+          }
+        ]
+      }
+    ],
+    "policy": "3",
+    "fields": "55",
+    "hash_seed": 12345
+  },
+  {
+    "mode": "random",
+    "phase": "before",
+    "route": [
+      {
+        "dst": "10.0.99.2",
+        "flags": [],
+        "nexthops": [
+          {
+            "gateway": "10.0.12.2",
+            "dev": "eth2",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.13.2",
+            "dev": "eth3",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.14.2",
+            "dev": "eth4",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.15.2",
+            "dev": "eth5",
+            "weight": 1,
+            "flags": []
+          }
+        ]
+      }
+    ],
+    "policy": "3",
+    "fields": "55",
+    "hash_seed": 12345
+  },
+  {
+    "mode": "random",
+    "phase": "after",
+    "route": [
+      {
+        "dst": "10.0.99.2",
+        "flags": [],
+        "nexthops": [
+          {
+            "gateway": "10.0.12.2",
+            "dev": "eth2",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.13.2",
+            "dev": "eth3",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.14.2",
+            "dev": "eth4",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.15.2",
+            "dev": "eth5",
+            "weight": 1,
+            "flags": []
+          }
+        ]
+      }
+    ],
+    "policy": "3",
+    "fields": "55",
+    "hash_seed": 12345
+  },
+  {
+    "mode": "eig",
+    "phase": "before",
+    "route": [
+      {
+        "dst": "10.0.99.2",
+        "flags": [],
+        "nexthops": [
+          {
+            "gateway": "10.0.12.2",
+            "dev": "eth2",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.13.2",
+            "dev": "eth3",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.14.2",
+            "dev": "eth4",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.15.2",
+            "dev": "eth5",
+            "weight": 1,
+            "flags": []
+          }
+        ]
+      }
+    ],
+    "policy": "3",
+    "fields": "55",
+    "hash_seed": 12345
+  },
+  {
+    "mode": "eig",
+    "phase": "after",
+    "route": [
+      {
+        "dst": "10.0.99.2",
+        "flags": [],
+        "nexthops": [
+          {
+            "gateway": "10.0.12.2",
+            "dev": "eth2",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.13.2",
+            "dev": "eth3",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.14.2",
+            "dev": "eth4",
+            "weight": 1,
+            "flags": []
+          },
+          {
+            "gateway": "10.0.15.2",
+            "dev": "eth5",
+            "weight": 1,
+            "flags": []
+          }
+        ]
+      }
+    ],
+    "policy": "3",
+    "fields": "55",
+    "hash_seed": 12345
+  }
+]

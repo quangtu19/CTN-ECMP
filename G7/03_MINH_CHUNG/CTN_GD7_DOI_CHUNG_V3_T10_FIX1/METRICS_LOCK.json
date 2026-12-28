@@ -1,0 +1,16 @@
+{
+  "primary": "state MAP accuracy",
+  "budget": 8,
+  "strata": "report all 2 K x 4 profiles separately; no pooled primary",
+  "exact_map_tie": "first in HYPOTHESES, independent of dictionary insertion order",
+  "near_tie_absolute_tolerance": 1e-12,
+  "near_tie_metric": "tie_fractional_accuracy is a sensitivity diagnostic, not primary",
+  "secondary": ["logloss", "brier", "coverage", "egress_top1", "timing", "retrospective first hit"],
+  "coverage_denominator": "configured K; training only; L3 port changes cannot guarantee all K branches",
+  "threshold": 0.95,
+  "threshold_interpretation": "confidence under model, not guarantee of correctness",
+  "first_hit": "retrospective fixed32; nonachievers remain censored at horizon",
+  "comparisons": "EIG vs sequential and random within strata; descriptive cluster CI, no confirmatory universal superiority or cherry-picked significance",
+  "locked_after": "G1-G6 and synthetic software checks viewed",
+  "locked_before": "new real G7 pilot/full"
+}

@@ -1,0 +1,36 @@
+PACKAGE PASS
+test_all_methods_use_same_holdout_and_new_training_flows (__main__.G7Tests.test_all_methods_use_same_holdout_and_new_training_flows) ... ok
+test_all_topologies_profiles_end_to_end (__main__.G7Tests.test_all_topologies_profiles_end_to_end) ... ok
+test_baseline_cross_method_drift_is_rejected (__main__.G7Tests.test_baseline_cross_method_drift_is_rejected) ... ok
+test_candidate_posterior_groundtruth_tampering (__main__.G7Tests.test_candidate_posterior_groundtruth_tampering) ... ok
+test_censoring_keeps_non_achievers (__main__.G7Tests.test_censoring_keeps_non_achievers) ... ok
+test_common_pools_and_sequential (__main__.G7Tests.test_common_pools_and_sequential) ... ok
+test_effective_key_reuse_matches_latent_enumeration (__main__.G7Tests.test_effective_key_reuse_matches_latent_enumeration) ... ok
+test_eig_identity_after_reused_key (__main__.G7Tests.test_eig_identity_after_reused_key) ... ok
+test_failure_cleanup_and_no_success_marker (__main__.G7Tests.test_failure_cleanup_and_no_success_marker) ... ok
+test_heldout_scoring_does_not_update_history (__main__.G7Tests.test_heldout_scoring_does_not_update_history) ... ok
+test_hypotheses_identifiable_under_declared_model (__main__.G7Tests.test_hypotheses_identifiable_under_declared_model) ... ok
+test_map_ties_are_reported (__main__.G7Tests.test_map_ties_are_reported) ... ok
+test_misspecified_data_does_not_get_forced_correct (__main__.G7Tests.test_misspecified_data_does_not_get_forced_correct) ... ok
+test_orders_and_disjoint_campaigns (__main__.G7Tests.test_orders_and_disjoint_campaigns) ... ok
+test_probability_and_information_identity (__main__.G7Tests.test_probability_and_information_identity) ... ok
+test_real_format_parser_and_drop_detection (__main__.G7Tests.test_real_format_parser_and_drop_detection) ... ok
+test_second_capture_initialization_failure_closes_first (__main__.G7Tests.test_second_capture_initialization_failure_closes_first) ... ok
+test_sequential_posterior_matches_joint_enumeration (__main__.G7Tests.test_sequential_posterior_matches_joint_enumeration) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 8.922s
+
+OK
+usage: g7.py run [-h] --output OUTPUT [--simulate] [--limit LIMIT]
+                 {pilot,full}
+
+positional arguments:
+  {pilot,full}
+
+options:
+  -h, --help       show this help message and exit
+  --output OUTPUT
+  --simulate
+  --limit LIMIT
+OFFLINE PASS. Cần pilot packet thật trước full.

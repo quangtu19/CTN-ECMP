@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "COMPUTATIONAL_EQUIVALENCE_ON_PREVIOUSLY_VIEWED_REAL_DATA_NOT_NEW_ACQUISITION",
+  "counts": {
+    "posterior_updates": 23040,
+    "score_prefixes": 3600,
+    "candidate_gains": 618240,
+    "eig_choices": 7680,
+    "runs": 240
+  },
+  "max_candidate_gain_absolute_error": 0.0,
+  "bitwise_equal_gains": true,
+  "exact_choices_and_rng_states": true,
+  "exact_posteriors_and_scores": true,
+  "source_unchanged": true,
+  "benchmark_cases": 192,
+  "elapsed_seconds": 75.45420929600368,
+  "reference_sha256": "3b037c9b20ac9f79799b8d025e6931a5a7b97fc46da2a3bcd489f89e76ce1da4",
+  "optimized_sha256": "b953a829012611671cd194d38de4ce99a556b7bb232b8532404de6f2426ec452"
+}

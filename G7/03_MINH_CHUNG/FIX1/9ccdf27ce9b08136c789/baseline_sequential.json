@@ -1,0 +1,44 @@
+[
+  {
+    "seq": 1,
+    "phase": "baseline",
+    "mode": "sequential",
+    "step": 0,
+    "flow_id": 0,
+    "group": "baseline",
+    "sport": 40000,
+    "dport": 33434,
+    "egress": "eth3",
+    "ingress": "eth2",
+    "status": "OK",
+    "packet_elapsed_s": 0.08829235
+  },
+  {
+    "seq": 2,
+    "phase": "baseline",
+    "mode": "sequential",
+    "step": 0,
+    "flow_id": 0,
+    "group": "baseline",
+    "sport": 40000,
+    "dport": 33434,
+    "egress": "eth3",
+    "ingress": "eth2",
+    "status": "OK",
+    "packet_elapsed_s": 0.097542315
+  },
+  {
+    "seq": 3,
+    "phase": "baseline",
+    "mode": "sequential",
+    "step": 0,
+    "flow_id": 0,
+    "group": "baseline",
+    "sport": 40000,
+    "dport": 33434,
+    "egress": "eth3",
+    "ingress": "eth2",
+    "status": "OK",
+    "packet_elapsed_s": 0.097789622
+  }
+]

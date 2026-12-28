@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "demo": false,
+  "blocks": 16,
+  "runs": 32,
+  "physical_probes": 6240,
+  "scores": 480,
+  "exact_packet_posterior_and_score_equivalence": true,
+  "lab_restored": true,
+  "environment": {
+    "kind": "REAL",
+    "kernel": "7.0.0-43-generic",
+    "python": "3.14.4",
+    "images": {
+      "d": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+      "r1": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+      "r2": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+      "r3": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+      "r4": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+      "r5": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06",
+      "s": "sha256:9bc1e46dd105a054bce724b6744200e951e8fdf4c17658912fbc54fd2e8a4b06"
+    },
+    "docker_server": "29.9.3",
+    "containerlab": "⣴⡾⠛⠛⠖ ⢠⣶⠟⠛⢷⣦ ⢸⣿⣧  ⣿ ⠘⠛⢻⡟⠛⠛  ⣾⣿⡀  ⣿⡇ ⣿⣿⡄ ⢸⡇ ⣿⡟⠛⠛⠃⢸⣿⠛⠛⣷⡄ \u001b[38;2;0;201;255m⣿⡇\u001b[0m      \u001b[38;2;0;201;255m⣿⡇\u001b[0m    \n⢸⣿     ⣿⡇   ⣿⡇⢸⣿⠹⣧⡀⣿   ⢸⡇   ⣸⡏⢹⣧  ⣿⡇ ⣿⡏⢿⣄⢸⡇ ⣿⣧⣤⣤ ⢸⣿⣀⣀⣾⠇ \u001b[38;2;0;201;255m⣿⡇⠐⠟⠛⢿⡆\u001b[0m \u001b[38;2;0;201;255m⣿⡷⠛⢿⣆\u001b[0m \n⠘⣿⣄  ⡀ ⢻⣧⡀ ⣠⣿⠃⢸⣿ ⠘⣷⣿   ⢸⡇  ⢠⣿⠷⠶⢿⡆ ⣿⡇ ⣿⡇ ⢻⣾⡇ ⣿⡇   ⢸⣿⠉⢻⣧⡀ \u001b[38;2;0;201;255m⣿⡇⢰⡟⠛⣻⡇\u001b[0m \u001b[38;2;0;201;255m⣿⡇\u001b[0m \u001b[38;2;0;201;255m⣸⡿\u001b[0m \n ⠈⠙⠛⠛⠉  ⠉⠛⠛⠋⠁ ⠘⠛  ⠈⠛   ⠘⠃  ⠚⠃  ⠘⠛ ⠛⠃ ⠛⠃  ⠙⠃ ⠛⠛⠛⠛⠃⠘⠛  ⠙⠓ \u001b[38;2;0;201;255m⠛⠃⠈⠛⠛⠙⠃\u001b[0m \u001b[38;2;0;201;255m⠛⠛⠛⠛⠁\u001b[0m \n\n    version: 0.81.1\n     commit: 1e15948d5\n       date: 2026-10-15T08:17:35Z\n     source: https://github.com/srl-labs/containerlab\n rel. notes: https://containerlab.dev/rn/0.81/#0811"
+  }
+}

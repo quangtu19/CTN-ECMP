@@ -1,0 +1,30 @@
+{
+  "stage": "likelihood-dev",
+  "decision": "KEEP_EPSILON_0.02",
+  "conditions": {
+    "both_2way_net_gain_at_least_two": true,
+    "both_2way_gain_on_two_hash_seeds": true,
+    "both_2way_no_seed_decrease": true,
+    "no_group_loses_more_than_one_correct": true,
+    "total_wrong_first95_does_not_increase": true,
+    "both_2way_logloss_does_not_increase": false,
+    "no_group_loses_more_than_one_branch": false
+  },
+  "criteria_sha256": "6e621230f719a032fcad1c9ddd2e82725a64429b4f4c7f7cc6c15ac090261e85",
+  "campaign_sha256": "13842add458513eb1f440d9c4db4e71a478d994de2eb0d93a1a54b70201f3399",
+  "candidate_eps": 0.005,
+  "control_eps": 0.02,
+  "n_pairs": 240,
+  "hard_cases_at_all_checkpoints": {
+    "0.02": {
+      "wrong": 145,
+      "compatible": 137,
+      "confident_wrong": 4
+    },
+    "0.005": {
+      "wrong": 138,
+      "compatible": 135,
+      "confident_wrong": 3
+    }
+  }
+}

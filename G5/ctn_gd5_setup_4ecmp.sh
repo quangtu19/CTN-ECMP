@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Idempotent lab deployment/config. Run via sudo bash ./ctn_gd5_setup_4ecmp.sh
+set -Eeuo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+if (( EUID != 0 )); then echo 'Hay dung: sudo bash ./ctn_gd5_setup_4ecmp.sh' >&2; exit 2; fi
+for bin in docker containerlab; do command -v "$bin" >/dev/null || { echo "Thieu $bin" >&2; exit 2; }; done
+TOPO='ctn-gd5-4ecmp.clab.yml'
+containerlab deploy -t "$TOPO"
+NODEPREFIX='clab-ctn-ecmp4-'
+node(){ docker exec "${NODEPREFIX}${1}" "${@:2}"; }
+addr(){ node "$1" ip -4 addr replace "$3" dev "$2"; node "$1" ip link set "$2" up; }
+route(){ local which="$1"; shift; node "$which" ip -4 route replace "$@"; }
+addr s eth1 10.0.1.2/30
+addr r1 eth1 10.0.1.1/30
+addr r1 eth2 10.0.12.1/30
+addr r1 eth3 10.0.13.1/30
+addr r1 eth4 10.0.14.1/30
+addr r1 eth5 10.0.15.1/30
+for n in 2 3 4 5; do
+  addr "r$n" eth1 "10.0.1${n}.2/30"
+  addr "r$n" eth2 "10.0.${n}4.1/30"
+  addr d "eth$((n-1))" "10.0.${n}4.2/30"
+  node "r$n" sysctl -w net.ipv4.ip_forward=1 >/dev/null
+  route "r$n" 10.0.99.2/32 via "10.0.${n}4.2" dev eth2
+  route "r$n" 10.0.1.2/32 via "10.0.1${n}.1" dev eth1
+done
+node d ip link set lo up
+node d ip -4 addr replace 10.0.99.2/32 dev lo
+route d 10.0.1.2/32 via 10.0.24.1 dev eth1
+node r1 sysctl -w net.ipv4.ip_forward=1 >/dev/null
+route s 10.0.99.2/32 via 10.0.1.1 dev eth1
+route r1 10.0.99.2/32 \
+  nexthop via 10.0.12.2 dev eth2 weight 1 \
+  nexthop via 10.0.13.2 dev eth3 weight 1 \
+  nexthop via 10.0.14.2 dev eth4 weight 1 \
+  nexthop via 10.0.15.2 dev eth5 weight 1
+# IMPORTANT: kernel documentation: toggling ip_forward resets IPv4 conf knobs.
+# Therefore disable rp_filter AFTER enabling forwarding on routers.
+for n in s r1 r2 r3 r4 r5 d; do
+  # Anti-spoof reverse-path filtering may disrupt asymmetric reply paths.
+  node "$n" sysctl -w net.ipv4.conf.all.rp_filter=0 >/dev/null
+  node "$n" sysctl -w net.ipv4.conf.default.rp_filter=0 >/dev/null
+  for p in eth0 eth1 eth2 eth3 eth4 eth5; do
+    if node "$n" ip link show dev "$p" >/dev/null 2>&1; then
+      node "$n" sysctl -w "net.ipv4.conf.${p}.rp_filter=0" >/dev/null
+    fi
+  done
+done
+# Set ground truth to L3 by default. Always change explicitly before each experiment.
+node r1 sysctl -w net.ipv4.fib_multipath_hash_policy=0 >/dev/null
+echo 'OK: da cau hinh 4 next-hop ECMP, 7 node, 9 data-plane links.'
+bash ./ctn_gd5_check_4ecmp.sh

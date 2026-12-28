@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "synthetic": false,
+  "stage": "likelihood-dev",
+  "runs": 480,
+  "pairs": 240,
+  "physical_probes": 93600,
+  "campaign_sha256": "13842add458513eb1f440d9c4db4e71a478d994de2eb0d93a1a54b70201f3399",
+  "driver_sha256": {
+    "integrated_trial.py": "4125065923c202d1014ed93459820559c0506b007634c37895a2ebaeb86803da",
+    "config_trial.py": "17c3aa4291a1b741a0ccada377f00067248bcdfc81c79497d34abc1b2674e542",
+    "likelihood_live.py": "71127b77013515b3e6413fcf5a41f9026ca338ff2027ca6dda19f13ca3d51481",
+    "TIEU_CHI_LIKELIHOOD.md": "6e621230f719a032fcad1c9ddd2e82725a64429b4f4c7f7cc6c15ac090261e85"
+  },
+  "lab_restored": true
+}
